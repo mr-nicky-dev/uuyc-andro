@@ -1,0 +1,229 @@
+package com.meizu.cloud.pushsdk.platform.b;
+
+import android.content.Context;
+import android.content.Intent;
+import android.content.pm.ResolveInfo;
+import android.content.pm.ServiceInfo;
+import android.text.TextUtils;
+import com.meizu.cloud.pushinternal.DebugLogger;
+import com.meizu.cloud.pushsdk.constants.PushConstants;
+import com.meizu.cloud.pushsdk.platform.message.BasicPushStatus;
+import java.util.List;
+import java.util.concurrent.ScheduledExecutorService;
+import p032c0.c0;
+
+/* JADX INFO: loaded from: classes.dex */
+public abstract class c<T extends BasicPushStatus> {
+
+    /* JADX INFO: renamed from: a, reason: collision with root package name */
+    protected final Context f27101a;
+
+    /* JADX INFO: renamed from: b, reason: collision with root package name */
+    protected String f27102b;
+
+    /* JADX INFO: renamed from: c, reason: collision with root package name */
+    protected String f27103c;
+
+    /* JADX INFO: renamed from: d, reason: collision with root package name */
+    protected String f27104d;
+
+    /* JADX INFO: renamed from: e, reason: collision with root package name */
+    protected final com.meizu.cloud.pushsdk.platform.a.a f27105e;
+
+    /* JADX INFO: renamed from: h, reason: collision with root package name */
+    private ScheduledExecutorService f27108h;
+
+    /* JADX INFO: renamed from: f, reason: collision with root package name */
+    protected boolean f27106f = true;
+
+    /* JADX INFO: renamed from: g, reason: collision with root package name */
+    protected boolean f27107g = true;
+
+    /* JADX INFO: renamed from: i, reason: collision with root package name */
+    private String f27109i = null;
+
+    public c(Context context, String str, String str2, com.meizu.cloud.pushsdk.platform.a.a aVar, ScheduledExecutorService scheduledExecutorService) {
+        this.f27108h = scheduledExecutorService;
+        this.f27101a = context;
+        this.f27102b = str;
+        this.f27103c = str2;
+        this.f27105e = aVar;
+    }
+
+    private boolean h() {
+        return this.f27107g && !this.f27101a.getPackageName().equals(this.f27109i);
+    }
+
+    public String a(Context context, String str) {
+        String str2 = null;
+        if (!TextUtils.isEmpty(str)) {
+            List<ResolveInfo> listQueryIntentServices = context.getPackageManager().queryIntentServices(new Intent(str), 0);
+            if (listQueryIntentServices != null) {
+                for (ResolveInfo resolveInfo : listQueryIntentServices) {
+                    if (PushConstants.PUSH_PACKAGE_NAME.equals(resolveInfo.serviceInfo.packageName)) {
+                        ServiceInfo serviceInfo = resolveInfo.serviceInfo;
+                        this.f27109i = serviceInfo.packageName;
+                        str2 = serviceInfo.name;
+                        break;
+                    }
+                }
+                if (TextUtils.isEmpty(str2) && listQueryIntentServices.size() > 0) {
+                    this.f27109i = listQueryIntentServices.get(0).serviceInfo.packageName;
+                    str2 = listQueryIntentServices.get(0).serviceInfo.name;
+                }
+            }
+        }
+        DebugLogger.i("Strategy", "current process packageName " + this.f27109i);
+        return str2;
+    }
+
+    public abstract void a(T t10);
+
+    public abstract boolean a();
+
+    public abstract T b();
+
+    public void b(String str) {
+        this.f27102b = str;
+    }
+
+    public abstract Intent c();
+
+    public void c(String str) {
+        this.f27103c = str;
+    }
+
+    public void d(String str) {
+        this.f27104d = str;
+    }
+
+    public abstract T e();
+
+    public abstract T f();
+
+    public abstract int g();
+
+    public boolean k() {
+        return this.f27107g && this.f27106f && !TextUtils.isEmpty(a(this.f27101a, PushConstants.MZ_PUSH_MANAGER_SERVICE_ACTION));
+    }
+
+    public boolean l() {
+        return 2 == g() || 32 == g();
+    }
+
+    public boolean m() {
+        ScheduledExecutorService scheduledExecutorService = this.f27108h;
+        if (scheduledExecutorService == null) {
+            return n();
+        }
+        scheduledExecutorService.execute(new Runnable() { // from class: com.meizu.cloud.pushsdk.platform.b.c.1
+            @Override // java.lang.Runnable
+            public void run() {
+                c.this.n();
+            }
+        });
+        return true;
+    }
+
+    /* JADX WARN: Code duplicated, block: B:43:0x00f1  */
+    /* JADX WARN: Code duplicated, block: B:45:0x010c A[RETURN] */
+    /* JADX WARN: Instruction removed from duplicated block: B:43:0x00f1, please report this as an issue */
+    public boolean n() {
+        BasicPushStatus basicPushStatusF;
+        if (a()) {
+            if (k()) {
+                DebugLogger.i("Strategy", "send message to remote service");
+                if (l()) {
+                    basicPushStatusF = null;
+                } else {
+                    basicPushStatusF = f();
+                    if (basicPushStatusF != null) {
+                        DebugLogger.e("Strategy", "local response " + basicPushStatusF);
+                        a(basicPushStatusF);
+                    }
+                }
+                Intent intentC = c();
+                if (intentC != null) {
+                    a(intentC);
+                }
+                Intent[] intentArrD = d();
+                if (intentArrD != null) {
+                    DebugLogger.e("Strategy", "send sendRpcRequests length " + intentArrD.length);
+                    for (Intent intent : intentArrD) {
+                        a(intent);
+                    }
+                }
+                com.meizu.cloud.pushsdk.a.a(this.f27101a);
+            } else {
+                basicPushStatusF = e();
+                DebugLogger.i("Strategy", "real response status " + basicPushStatusF);
+                if (basicPushStatusF != null) {
+                    if (l() && "20000".equals(basicPushStatusF.getCode())) {
+                        return true;
+                    }
+                    if (h()) {
+                        DebugLogger.e("Strategy", "response all request in local app");
+                    } else {
+                        String code = basicPushStatusF.getCode();
+                        if (TextUtils.isEmpty(code)) {
+                            code = "0";
+                        }
+                        if (BasicPushStatus.SUCCESS_CODE.equals(basicPushStatusF.getCode())) {
+                            a(basicPushStatusF);
+                        }
+                        int iIntValue = Integer.valueOf(code).intValue();
+                        if (a(iIntValue)) {
+                            StringBuilder sbL = H.b.l(iIntValue, "service error so notify pushManager invoker code=", " message ");
+                            sbL.append(basicPushStatusF.getMessage());
+                            DebugLogger.e("Strategy", sbL.toString());
+                            a(basicPushStatusF);
+                        }
+                    }
+                }
+            }
+            if (basicPushStatusF != null) {
+                return true;
+            }
+            DebugLogger.e("Strategy", "current status code " + basicPushStatusF.getCode());
+            return !b(basicPushStatusF);
+        }
+        DebugLogger.e("Strategy", "Missing required parameters");
+        basicPushStatusF = b();
+        a(basicPushStatusF);
+        if (basicPushStatusF != null) {
+            return true;
+        }
+        DebugLogger.e("Strategy", "current status code " + basicPushStatusF.getCode());
+        return !b(basicPushStatusF);
+    }
+
+    private boolean b(T t10) {
+        int iIntValue = Integer.valueOf(t10.getCode()).intValue();
+        if (iIntValue <= 200 || iIntValue >= 600) {
+            return (iIntValue > 1000 && iIntValue < 2000) || iIntValue == 0;
+        }
+        return true;
+    }
+
+    public void a(Intent intent) {
+        try {
+            intent.setPackage(this.f27109i);
+            intent.setAction(PushConstants.MZ_PUSH_MANAGER_SERVICE_ACTION);
+            this.f27101a.startService(intent);
+        } catch (Exception e5) {
+            c0.u(e5, new StringBuilder("start RemoteService error "), "Strategy");
+        }
+    }
+
+    public Intent[] d() {
+        return null;
+    }
+
+    public void a(boolean z) {
+        this.f27106f = z;
+    }
+
+    private boolean a(int i10) {
+        return i10 >= 110000 && i10 <= 200000;
+    }
+}

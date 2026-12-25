@@ -1,0 +1,26 @@
+package com.sensorsdata.analytics.android.sdk.data.persistent;
+
+import com.sensorsdata.analytics.android.sdk.data.adapter.DbParams;
+
+/* JADX INFO: compiled from: r8-map-id-035cb487916edeaaee7339433aa138750c0722929ddf6d289535f1966af777f9 */
+/* JADX INFO: loaded from: classes2.dex */
+public class PersistentLoginId extends PersistentIdentity<String> {
+    public PersistentLoginId() {
+        super(DbParams.PersistentName.LOGIN_ID, new PersistentIdentity.PersistentSerializer<String>() { // from class: com.sensorsdata.analytics.android.sdk.data.persistent.PersistentLoginId.1
+            @Override // com.sensorsdata.analytics.android.sdk.data.persistent.PersistentIdentity.PersistentSerializer
+            public String create() {
+                return null;
+            }
+
+            @Override // com.sensorsdata.analytics.android.sdk.data.persistent.PersistentIdentity.PersistentSerializer
+            public String load(String str) {
+                return str;
+            }
+
+            @Override // com.sensorsdata.analytics.android.sdk.data.persistent.PersistentIdentity.PersistentSerializer
+            public String save(String str) {
+                return str;
+            }
+        });
+    }
+}

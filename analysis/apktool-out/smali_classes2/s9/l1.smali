@@ -1,0 +1,151 @@
+.class public final Ls9/l1;
+.super Ljava/lang/Object;
+.source "r8-map-id-035cb487916edeaaee7339433aa138750c0722929ddf6d289535f1966af777f9"
+
+# interfaces
+.implements LNe/a;
+
+
+# instance fields
+.field public final synthetic a:I
+
+.field public final synthetic b:LNe/d;
+
+.field public final synthetic c:Le9/H5;
+
+
+# direct methods
+.method public synthetic constructor <init>(LNe/d;Le9/H5;I)V
+    .locals 0
+
+    .line 1
+    iput p3, p0, Ls9/l1;->a:I
+
+    .line 2
+    .line 3
+    iput-object p1, p0, Ls9/l1;->b:LNe/d;
+
+    .line 4
+    .line 5
+    iput-object p2, p0, Ls9/l1;->c:Le9/H5;
+
+    .line 6
+    .line 7
+    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
+
+    .line 8
+    .line 9
+    .line 10
+    return-void
+.end method
+
+
+# virtual methods
+.method public final invoke()Ljava/lang/Object;
+    .locals 2
+
+    .line 1
+    iget v0, p0, Ls9/l1;->a:I
+
+    .line 2
+    .line 3
+    packed-switch v0, :pswitch_data_0
+
+    .line 4
+    .line 5
+    .line 6
+    iget-object v0, p0, Ls9/l1;->b:LNe/d;
+
+    .line 7
+    .line 8
+    iget-object v1, p0, Ls9/l1;->c:Le9/H5;
+
+    .line 9
+    .line 10
+    invoke-interface {v0, v1}, LNe/d;->e(Ljava/lang/Object;)Ljava/lang/Object;
+
+    .line 11
+    .line 12
+    .line 13
+    sget-object v0, Lye/A;->a:Lye/A;
+
+    .line 14
+    .line 15
+    return-object v0
+
+    .line 16
+    :pswitch_0
+    iget-object v0, p0, Ls9/l1;->c:Le9/H5;
+
+    .line 17
+    .line 18
+    iget-wide v0, v0, Le9/H5;->a:J
+
+    .line 19
+    .line 20
+    invoke-static {v0, v1}, Ljava/lang/Long;->valueOf(J)Ljava/lang/Long;
+
+    .line 21
+    .line 22
+    .line 23
+    move-result-object v0
+
+    .line 24
+    iget-object v1, p0, Ls9/l1;->b:LNe/d;
+
+    .line 25
+    .line 26
+    invoke-interface {v1, v0}, LNe/d;->e(Ljava/lang/Object;)Ljava/lang/Object;
+
+    .line 27
+    .line 28
+    .line 29
+    sget-object v0, Lye/A;->a:Lye/A;
+
+    .line 30
+    .line 31
+    return-object v0
+
+    .line 32
+    :pswitch_1
+    iget-object v0, p0, Ls9/l1;->c:Le9/H5;
+
+    .line 33
+    .line 34
+    iget-wide v0, v0, Le9/H5;->a:J
+
+    .line 35
+    .line 36
+    invoke-static {v0, v1}, Ljava/lang/Long;->valueOf(J)Ljava/lang/Long;
+
+    .line 37
+    .line 38
+    .line 39
+    move-result-object v0
+
+    .line 40
+    iget-object v1, p0, Ls9/l1;->b:LNe/d;
+
+    .line 41
+    .line 42
+    invoke-interface {v1, v0}, LNe/d;->e(Ljava/lang/Object;)Ljava/lang/Object;
+
+    .line 43
+    .line 44
+    .line 45
+    sget-object v0, Lye/A;->a:Lye/A;
+
+    .line 46
+    .line 47
+    return-object v0
+
+    .line 48
+    nop
+
+    .line 49
+    :pswitch_data_0
+    .packed-switch 0x0
+        :pswitch_1
+        :pswitch_0
+    .end packed-switch
+.end method

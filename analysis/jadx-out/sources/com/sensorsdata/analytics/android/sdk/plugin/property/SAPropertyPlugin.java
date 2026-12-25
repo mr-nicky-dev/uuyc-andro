@@ -1,0 +1,26 @@
+package com.sensorsdata.analytics.android.sdk.plugin.property;
+
+import com.sensorsdata.analytics.android.sdk.plugin.property.beans.SAPropertiesFetcher;
+import com.sensorsdata.analytics.android.sdk.plugin.property.beans.SAPropertyFilter;
+
+/* JADX INFO: compiled from: r8-map-id-035cb487916edeaaee7339433aa138750c0722929ddf6d289535f1966af777f9 */
+/* JADX INFO: loaded from: classes2.dex */
+public abstract class SAPropertyPlugin implements ISAPropertyPlugin {
+    @Override // com.sensorsdata.analytics.android.sdk.plugin.property.ISAPropertyPlugin
+    public String getName() {
+        return getClass().getName();
+    }
+
+    @Override // com.sensorsdata.analytics.android.sdk.plugin.property.ISAPropertyPlugin
+    public boolean isMatchedWithFilter(SAPropertyFilter sAPropertyFilter) {
+        return sAPropertyFilter.getType().isTrack();
+    }
+
+    @Override // com.sensorsdata.analytics.android.sdk.plugin.property.ISAPropertyPlugin
+    public SAPropertyPluginPriority priority() {
+        return SAPropertyPluginPriority.DEFAULT;
+    }
+
+    @Override // com.sensorsdata.analytics.android.sdk.plugin.property.ISAPropertyPlugin
+    public abstract void properties(SAPropertiesFetcher sAPropertiesFetcher);
+}

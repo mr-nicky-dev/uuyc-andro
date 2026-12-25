@@ -1,0 +1,34 @@
+.class public final Lcom/game/platform/code/BarcodeReader$Companion;
+.super Ljava/lang/Object;
+.source "r8-map-id-035cb487916edeaaee7339433aa138750c0722929ddf6d289535f1966af777f9"
+
+
+# annotations
+.annotation system Ldalvik/annotation/EnclosingClass;
+    value = Lcom/game/platform/code/BarcodeReader;
+.end annotation
+
+.annotation system Ldalvik/annotation/InnerClass;
+    accessFlags = 0x19
+    name = "Companion"
+.end annotation
+
+
+# direct methods
+.method private constructor <init>()V
+    .locals 0
+
+    .line 2
+    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
+
+    return-void
+.end method
+
+.method public synthetic constructor <init>(LOe/f;)V
+    .locals 0
+
+    .line 1
+    invoke-direct {p0}, Lcom/game/platform/code/BarcodeReader$Companion;-><init>()V
+
+    return-void
+.end method

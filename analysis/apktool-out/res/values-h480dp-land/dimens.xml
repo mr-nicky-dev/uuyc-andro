@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <dimen name="aa">0.0dp</dimen>
+    <dimen name="gr">22.0dp</dimen>
+    <dimen name="a6">48.0dp</dimen>
+    <dimen name="az">48.0dp</dimen>
+    <dimen name="vz">168.0dp</dimen>
+    <dimen name="ce">0.0dp</dimen>
+</resources>

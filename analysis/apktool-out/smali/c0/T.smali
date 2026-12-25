@@ -1,0 +1,161 @@
+.class public final synthetic Lc0/T;
+.super Ljava/lang/Object;
+.source "r8-map-id-035cb487916edeaaee7339433aa138750c0722929ddf6d289535f1966af777f9"
+
+# interfaces
+.implements LNe/a;
+
+
+# instance fields
+.field public final synthetic a:I
+
+.field public final synthetic b:Lc0/U;
+
+
+# direct methods
+.method public synthetic constructor <init>(Lc0/U;I)V
+    .locals 0
+
+    .line 1
+    iput p2, p0, Lc0/T;->a:I
+
+    .line 2
+    .line 3
+    iput-object p1, p0, Lc0/T;->b:Lc0/U;
+
+    .line 4
+    .line 5
+    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
+
+    .line 6
+    .line 7
+    .line 8
+    return-void
+.end method
+
+
+# virtual methods
+.method public final invoke()Ljava/lang/Object;
+    .locals 3
+
+    .line 1
+    iget v0, p0, Lc0/T;->a:I
+
+    .line 2
+    .line 3
+    packed-switch v0, :pswitch_data_0
+
+    .line 4
+    .line 5
+    .line 6
+    iget-object v0, p0, Lc0/T;->b:Lc0/U;
+
+    .line 7
+    .line 8
+    iget-object v0, v0, Lc0/U;->u:LF0/b0;
+
+    .line 9
+    .line 10
+    check-cast v0, LF0/L0;
+
+    .line 11
+    .line 12
+    invoke-virtual {v0}, LF0/L0;->getValue()Ljava/lang/Object;
+
+    .line 13
+    .line 14
+    .line 15
+    move-result-object v0
+
+    .line 16
+    check-cast v0, Lo1/y;
+
+    .line 17
+    .line 18
+    if-eqz v0, :cond_0
+
+    .line 19
+    .line 20
+    const-wide/16 v1, 0x0
+
+    .line 21
+    .line 22
+    invoke-interface {v0, v1, v2}, Lo1/y;->Q(J)J
+
+    .line 23
+    .line 24
+    .line 25
+    move-result-wide v0
+
+    .line 26
+    goto :goto_0
+
+    .line 27
+    :cond_0
+    const-wide v0, 0x7fc000007fc00000L    # 2.247117487993712E307
+
+    .line 28
+    .line 29
+    .line 30
+    .line 31
+    .line 32
+    :goto_0
+    new-instance v2, LY0/b;
+
+    .line 33
+    .line 34
+    invoke-direct {v2, v0, v1}, LY0/b;-><init>(J)V
+
+    .line 35
+    .line 36
+    .line 37
+    return-object v2
+
+    .line 38
+    :pswitch_0
+    iget-object v0, p0, Lc0/T;->b:Lc0/U;
+
+    .line 39
+    .line 40
+    iget-wide v0, v0, Lc0/U;->w:J
+
+    .line 41
+    .line 42
+    new-instance v2, LY0/b;
+
+    .line 43
+    .line 44
+    invoke-direct {v2, v0, v1}, LY0/b;-><init>(J)V
+
+    .line 45
+    .line 46
+    .line 47
+    return-object v2
+
+    .line 48
+    :pswitch_1
+    iget-object v0, p0, Lc0/T;->b:Lc0/U;
+
+    .line 49
+    .line 50
+    invoke-virtual {v0}, Lc0/U;->U0()V
+
+    .line 51
+    .line 52
+    .line 53
+    sget-object v0, Lye/A;->a:Lye/A;
+
+    .line 54
+    .line 55
+    return-object v0
+
+    .line 56
+    nop
+
+    .line 57
+    :pswitch_data_0
+    .packed-switch 0x0
+        :pswitch_1
+        :pswitch_0
+    .end packed-switch
+.end method

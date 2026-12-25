@@ -1,0 +1,47 @@
+package com.netease.inner.pushclient.miui;
+
+import android.content.Context;
+import android.text.TextUtils;
+import com.netease.inner.pushclient.PushManager;
+import com.netease.push.utils.PushLog;
+import p032c0.c0;
+
+/* JADX INFO: compiled from: r8-map-id-035cb487916edeaaee7339433aa138750c0722929ddf6d289535f1966af777f9 */
+/* JADX INFO: loaded from: classes.dex */
+public class MIUI {
+    private static final String TAG = "NGPush_MIUI";
+    private static MIUI s_inst = new MIUI();
+    String m_appid = "";
+    String m_appkey = "";
+    private Context m_ctx;
+    String m_regid;
+
+    public static MIUI getInst() {
+        return s_inst;
+    }
+
+    private void patchPlaceholder() {
+        PushLog.i(TAG, "PatchPlaceholder");
+    }
+
+    public void init(Context context) {
+        String str = TAG;
+        PushLog.i(str, "init");
+        this.m_ctx = context;
+        this.m_appid = PushManager.getInstance().getAppID(context, "miui");
+        this.m_appkey = PushManager.getInstance().getAppKey(context, "miui");
+        if (TextUtils.isEmpty(this.m_appid)) {
+            PushLog.e(str, "AppID is empty");
+            return;
+        }
+        if (TextUtils.isEmpty(this.m_appkey)) {
+            PushLog.e(str, "AppKey is empty");
+            return;
+        }
+        try {
+            PushClient.class.getMethod("registerPush", Context.class, String.class, String.class).invoke(null, this.m_ctx, this.m_appid, this.m_appkey);
+        } catch (Exception e5) {
+            c0.z(e5, new StringBuilder("MiPush_SDK_Client jars not found:"), TAG);
+        }
+    }
+}

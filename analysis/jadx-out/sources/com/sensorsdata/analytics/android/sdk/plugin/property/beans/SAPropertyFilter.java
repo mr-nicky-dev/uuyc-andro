@@ -1,0 +1,62 @@
+package com.sensorsdata.analytics.android.sdk.plugin.property.beans;
+
+import com.sensorsdata.analytics.android.sdk.internal.beans.EventType;
+import java.util.HashMap;
+import java.util.Map;
+import org.json.JSONObject;
+
+/* JADX INFO: compiled from: r8-map-id-035cb487916edeaaee7339433aa138750c0722929ddf6d289535f1966af777f9 */
+/* JADX INFO: loaded from: classes2.dex */
+public class SAPropertyFilter {
+    public static final String IDENTITIES = "identities";
+    public static final String LIB = "lib";
+    public static final String PROPERTIES = "properties";
+    private String event;
+    private final Map<String, JSONObject> eventJson = new HashMap();
+    long time;
+    private EventType type;
+
+    public String getEvent() {
+        return this.event;
+    }
+
+    public JSONObject getEventJson(String str) {
+        return this.eventJson.get(str);
+    }
+
+    public JSONObject getProperties() {
+        return this.eventJson.get(PROPERTIES);
+    }
+
+    public long getTime() {
+        return this.time;
+    }
+
+    public EventType getType() {
+        return this.type;
+    }
+
+    public void setEvent(String str) {
+        this.event = str;
+    }
+
+    public void setEventJson(String str, JSONObject jSONObject) {
+        this.eventJson.put(str, jSONObject);
+    }
+
+    public void setProperties(JSONObject jSONObject) {
+        this.eventJson.put(PROPERTIES, jSONObject);
+    }
+
+    public void setTime(long j) {
+        this.time = j;
+    }
+
+    public void setType(EventType eventType) {
+        this.type = eventType;
+    }
+
+    public String toString() {
+        return "SAPropertyFilter{event='" + this.event + "', type=" + this.type + ", time=" + this.time + ", eventJson=" + this.eventJson + '}';
+    }
+}

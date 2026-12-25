@@ -1,0 +1,1377 @@
+.class public final Lcom/netease/push/proto/nano/ClientSdkgate$AckReceiveNotification;
+.super Lcom/google/protobuf/a2;
+.source "r8-map-id-035cb487916edeaaee7339433aa138750c0722929ddf6d289535f1966af777f9"
+
+# interfaces
+.implements Lcom/netease/push/proto/nano/ClientSdkgate$AckReceiveNotificationOrBuilder;
+
+
+# annotations
+.annotation system Ldalvik/annotation/EnclosingClass;
+    value = Lcom/netease/push/proto/nano/ClientSdkgate;
+.end annotation
+
+.annotation system Ldalvik/annotation/InnerClass;
+    accessFlags = 0x19
+    name = "AckReceiveNotification"
+.end annotation
+
+.annotation system Ldalvik/annotation/MemberClasses;
+    value = {
+        Lcom/netease/push/proto/nano/ClientSdkgate$AckReceiveNotification$Builder;
+    }
+.end annotation
+
+
+# static fields
+.field private static final DEFAULT_INSTANCE:Lcom/netease/push/proto/nano/ClientSdkgate$AckReceiveNotification;
+
+.field private static final PARSER:Lcom/google/protobuf/Y2;
+    .annotation system Ldalvik/annotation/Signature;
+        value = {
+            "Lcom/google/protobuf/Y2;"
+        }
+    .end annotation
+.end field
+
+.field public static final PUSH_IDS_FIELD_NUMBER:I = 0x1
+
+.field private static final serialVersionUID:J
+
+
+# instance fields
+.field private memoizedIsInitialized:B
+
+.field private pushIds_:Lcom/google/protobuf/s2;
+
+
+# direct methods
+.method static constructor <clinit>()V
+    .locals 1
+
+    .line 1
+    new-instance v0, Lcom/netease/push/proto/nano/ClientSdkgate$AckReceiveNotification;
+
+    .line 2
+    .line 3
+    invoke-direct {v0}, Lcom/netease/push/proto/nano/ClientSdkgate$AckReceiveNotification;-><init>()V
+
+    .line 4
+    .line 5
+    .line 6
+    sput-object v0, Lcom/netease/push/proto/nano/ClientSdkgate$AckReceiveNotification;->DEFAULT_INSTANCE:Lcom/netease/push/proto/nano/ClientSdkgate$AckReceiveNotification;
+
+    .line 7
+    .line 8
+    new-instance v0, Lcom/netease/push/proto/nano/ClientSdkgate$AckReceiveNotification$1;
+
+    .line 9
+    .line 10
+    invoke-direct {v0}, Lcom/netease/push/proto/nano/ClientSdkgate$AckReceiveNotification$1;-><init>()V
+
+    .line 11
+    .line 12
+    .line 13
+    sput-object v0, Lcom/netease/push/proto/nano/ClientSdkgate$AckReceiveNotification;->PARSER:Lcom/google/protobuf/Y2;
+
+    .line 14
+    .line 15
+    return-void
+.end method
+
+.method private constructor <init>()V
+    .locals 1
+
+    .line 5
+    invoke-direct {p0}, Lcom/google/protobuf/a2;-><init>()V
+
+    const/4 v0, -0x1
+
+    .line 6
+    iput-byte v0, p0, Lcom/netease/push/proto/nano/ClientSdkgate$AckReceiveNotification;->memoizedIsInitialized:B
+
+    .line 7
+    sget-object v0, Lcom/google/protobuf/r2;->c:Lcom/google/protobuf/r2;
+
+    iput-object v0, p0, Lcom/netease/push/proto/nano/ClientSdkgate$AckReceiveNotification;->pushIds_:Lcom/google/protobuf/s2;
+
+    return-void
+.end method
+
+.method private constructor <init>(Lcom/google/protobuf/N1;)V
+    .locals 0
+    .annotation system Ldalvik/annotation/Signature;
+        value = {
+            "(",
+            "Lcom/google/protobuf/N1;",
+            ")V"
+        }
+    .end annotation
+
+    .line 3
+    invoke-direct {p0, p1}, Lcom/google/protobuf/a2;-><init>(Lcom/google/protobuf/N1;)V
+
+    const/4 p1, -0x1
+
+    .line 4
+    iput-byte p1, p0, Lcom/netease/push/proto/nano/ClientSdkgate$AckReceiveNotification;->memoizedIsInitialized:B
+
+    return-void
+.end method
+
+.method public synthetic constructor <init>(Lcom/google/protobuf/N1;Lcom/netease/push/proto/nano/ClientSdkgate$1;)V
+    .locals 0
+
+    .line 2
+    invoke-direct {p0, p1}, Lcom/netease/push/proto/nano/ClientSdkgate$AckReceiveNotification;-><init>(Lcom/google/protobuf/N1;)V
+
+    return-void
+.end method
+
+.method private constructor <init>(Lcom/google/protobuf/s;Lcom/google/protobuf/z1;)V
+    .locals 6
+    .annotation system Ldalvik/annotation/Throws;
+        value = {
+            Lcom/google/protobuf/m2;
+        }
+    .end annotation
+
+    .line 8
+    invoke-direct {p0}, Lcom/netease/push/proto/nano/ClientSdkgate$AckReceiveNotification;-><init>()V
+
+    .line 9
+    invoke-virtual {p2}, Ljava/lang/Object;->getClass()Ljava/lang/Class;
+
+    .line 10
+    invoke-static {}, Lcom/google/protobuf/A3;->a()Lcom/google/protobuf/w3;
+
+    move-result-object v0
+
+    const/4 v1, 0x0
+
+    move v2, v1
+
+    :cond_0
+    :goto_0
+    if-nez v1, :cond_5
+
+    .line 11
+    :try_start_0
+    invoke-virtual {p1}, Lcom/google/protobuf/s;->F()I
+
+    move-result v3
+
+    const/4 v4, 0x1
+
+    if-eqz v3, :cond_1
+
+    const/16 v5, 0xa
+
+    if-eq v3, v5, :cond_2
+
+    .line 12
+    invoke-virtual {p0, p1, v0, p2, v3}, Lcom/google/protobuf/a2;->parseUnknownField(Lcom/google/protobuf/s;Lcom/google/protobuf/w3;Lcom/google/protobuf/z1;I)Z
+
+    move-result v3
+
+    if-nez v3, :cond_0
+
+    :cond_1
+    move v1, v4
+
+    goto :goto_0
+
+    :catchall_0
+    move-exception p1
+
+    goto :goto_3
+
+    :catch_0
+    move-exception p1
+
+    goto :goto_1
+
+    :catch_1
+    move-exception p1
+
+    goto :goto_2
+
+    .line 13
+    :cond_2
+    invoke-virtual {p1}, Lcom/google/protobuf/s;->E()Ljava/lang/String;
+
+    move-result-object v3
+
+    if-nez v2, :cond_3
+
+    .line 14
+    new-instance v5, Lcom/google/protobuf/r2;
+
+    invoke-direct {v5}, Lcom/google/protobuf/r2;-><init>()V
+
+    iput-object v5, p0, Lcom/netease/push/proto/nano/ClientSdkgate$AckReceiveNotification;->pushIds_:Lcom/google/protobuf/s2;
+
+    move v2, v4
+
+    .line 15
+    :cond_3
+    iget-object v4, p0, Lcom/netease/push/proto/nano/ClientSdkgate$AckReceiveNotification;->pushIds_:Lcom/google/protobuf/s2;
+
+    invoke-interface {v4, v3}, Ljava/util/List;->add(Ljava/lang/Object;)Z
+    :try_end_0
+    .catch Lcom/google/protobuf/m2; {:try_start_0 .. :try_end_0} :catch_1
+    .catch Ljava/io/IOException; {:try_start_0 .. :try_end_0} :catch_0
+    .catchall {:try_start_0 .. :try_end_0} :catchall_0
+
+    goto :goto_0
+
+    .line 16
+    :goto_1
+    :try_start_1
+    new-instance p2, Lcom/google/protobuf/m2;
+
+    invoke-direct {p2, p1}, Lcom/google/protobuf/m2;-><init>(Ljava/io/IOException;)V
+
+    .line 17
+    iput-object p0, p2, Lcom/google/protobuf/m2;->a:Lcom/google/protobuf/O2;
+
+    .line 18
+    throw p2
+
+    .line 19
+    :goto_2
+    iput-object p0, p1, Lcom/google/protobuf/m2;->a:Lcom/google/protobuf/O2;
+
+    .line 20
+    throw p1
+    :try_end_1
+    .catchall {:try_start_1 .. :try_end_1} :catchall_0
+
+    :goto_3
+    if-eqz v2, :cond_4
+
+    .line 21
+    iget-object p2, p0, Lcom/netease/push/proto/nano/ClientSdkgate$AckReceiveNotification;->pushIds_:Lcom/google/protobuf/s2;
+
+    invoke-interface {p2}, Lcom/google/protobuf/s2;->k()Lcom/google/protobuf/s2;
+
+    move-result-object p2
+
+    iput-object p2, p0, Lcom/netease/push/proto/nano/ClientSdkgate$AckReceiveNotification;->pushIds_:Lcom/google/protobuf/s2;
+
+    .line 22
+    :cond_4
+    invoke-virtual {v0}, Lcom/google/protobuf/w3;->a()Lcom/google/protobuf/A3;
+
+    move-result-object p2
+
+    iput-object p2, p0, Lcom/google/protobuf/a2;->unknownFields:Lcom/google/protobuf/A3;
+
+    .line 23
+    invoke-virtual {p0}, Lcom/google/protobuf/a2;->makeExtensionsImmutable()V
+
+    .line 24
+    throw p1
+
+    :cond_5
+    if-eqz v2, :cond_6
+
+    .line 25
+    iget-object p1, p0, Lcom/netease/push/proto/nano/ClientSdkgate$AckReceiveNotification;->pushIds_:Lcom/google/protobuf/s2;
+
+    invoke-interface {p1}, Lcom/google/protobuf/s2;->k()Lcom/google/protobuf/s2;
+
+    move-result-object p1
+
+    iput-object p1, p0, Lcom/netease/push/proto/nano/ClientSdkgate$AckReceiveNotification;->pushIds_:Lcom/google/protobuf/s2;
+
+    .line 26
+    :cond_6
+    invoke-virtual {v0}, Lcom/google/protobuf/w3;->a()Lcom/google/protobuf/A3;
+
+    move-result-object p1
+
+    iput-object p1, p0, Lcom/google/protobuf/a2;->unknownFields:Lcom/google/protobuf/A3;
+
+    .line 27
+    invoke-virtual {p0}, Lcom/google/protobuf/a2;->makeExtensionsImmutable()V
+
+    return-void
+.end method
+
+.method public synthetic constructor <init>(Lcom/google/protobuf/s;Lcom/google/protobuf/z1;Lcom/netease/push/proto/nano/ClientSdkgate$1;)V
+    .locals 0
+    .annotation system Ldalvik/annotation/Throws;
+        value = {
+            Lcom/google/protobuf/m2;
+        }
+    .end annotation
+
+    .line 1
+    invoke-direct {p0, p1, p2}, Lcom/netease/push/proto/nano/ClientSdkgate$AckReceiveNotification;-><init>(Lcom/google/protobuf/s;Lcom/google/protobuf/z1;)V
+
+    return-void
+.end method
+
+.method public static synthetic access$24300()Z
+    .locals 1
+
+    .line 1
+    sget-boolean v0, Lcom/google/protobuf/a2;->alwaysUseFieldBuilders:Z
+
+    .line 2
+    .line 3
+    return v0
+.end method
+
+.method public static synthetic access$24500(Lcom/netease/push/proto/nano/ClientSdkgate$AckReceiveNotification;)Lcom/google/protobuf/s2;
+    .locals 0
+
+    .line 1
+    iget-object p0, p0, Lcom/netease/push/proto/nano/ClientSdkgate$AckReceiveNotification;->pushIds_:Lcom/google/protobuf/s2;
+
+    .line 2
+    .line 3
+    return-object p0
+.end method
+
+.method public static synthetic access$24502(Lcom/netease/push/proto/nano/ClientSdkgate$AckReceiveNotification;Lcom/google/protobuf/s2;)Lcom/google/protobuf/s2;
+    .locals 0
+
+    .line 1
+    iput-object p1, p0, Lcom/netease/push/proto/nano/ClientSdkgate$AckReceiveNotification;->pushIds_:Lcom/google/protobuf/s2;
+
+    .line 2
+    .line 3
+    return-object p1
+.end method
+
+.method public static synthetic access$24600(Lcom/netease/push/proto/nano/ClientSdkgate$AckReceiveNotification;)Lcom/google/protobuf/A3;
+    .locals 0
+
+    .line 1
+    iget-object p0, p0, Lcom/google/protobuf/a2;->unknownFields:Lcom/google/protobuf/A3;
+
+    .line 2
+    .line 3
+    return-object p0
+.end method
+
+.method public static synthetic access$24700()Lcom/google/protobuf/Y2;
+    .locals 1
+
+    .line 1
+    sget-object v0, Lcom/netease/push/proto/nano/ClientSdkgate$AckReceiveNotification;->PARSER:Lcom/google/protobuf/Y2;
+
+    .line 2
+    .line 3
+    return-object v0
+.end method
+
+.method public static synthetic access$24800(Lcom/google/protobuf/o;)V
+    .locals 0
+    .annotation system Ldalvik/annotation/Throws;
+        value = {
+            Ljava/lang/IllegalArgumentException;
+        }
+    .end annotation
+
+    .line 1
+    invoke-static {p0}, Lcom/google/protobuf/f;->checkByteStringIsUtf8(Lcom/google/protobuf/o;)V
+
+    .line 2
+    .line 3
+    .line 4
+    return-void
+.end method
+
+.method public static getDefaultInstance()Lcom/netease/push/proto/nano/ClientSdkgate$AckReceiveNotification;
+    .locals 1
+
+    .line 1
+    sget-object v0, Lcom/netease/push/proto/nano/ClientSdkgate$AckReceiveNotification;->DEFAULT_INSTANCE:Lcom/netease/push/proto/nano/ClientSdkgate$AckReceiveNotification;
+
+    .line 2
+    .line 3
+    return-object v0
+.end method
+
+.method public static final getDescriptor()Lcom/google/protobuf/a1;
+    .locals 1
+
+    .line 1
+    invoke-static {}, Lcom/netease/push/proto/nano/ClientSdkgate;->access$23900()Lcom/google/protobuf/a1;
+
+    .line 2
+    .line 3
+    .line 4
+    move-result-object v0
+
+    .line 5
+    return-object v0
+.end method
+
+.method public static newBuilder()Lcom/netease/push/proto/nano/ClientSdkgate$AckReceiveNotification$Builder;
+    .locals 1
+
+    .line 1
+    sget-object v0, Lcom/netease/push/proto/nano/ClientSdkgate$AckReceiveNotification;->DEFAULT_INSTANCE:Lcom/netease/push/proto/nano/ClientSdkgate$AckReceiveNotification;
+
+    invoke-virtual {v0}, Lcom/netease/push/proto/nano/ClientSdkgate$AckReceiveNotification;->toBuilder()Lcom/netease/push/proto/nano/ClientSdkgate$AckReceiveNotification$Builder;
+
+    move-result-object v0
+
+    return-object v0
+.end method
+
+.method public static newBuilder(Lcom/netease/push/proto/nano/ClientSdkgate$AckReceiveNotification;)Lcom/netease/push/proto/nano/ClientSdkgate$AckReceiveNotification$Builder;
+    .locals 1
+
+    .line 2
+    sget-object v0, Lcom/netease/push/proto/nano/ClientSdkgate$AckReceiveNotification;->DEFAULT_INSTANCE:Lcom/netease/push/proto/nano/ClientSdkgate$AckReceiveNotification;
+
+    invoke-virtual {v0}, Lcom/netease/push/proto/nano/ClientSdkgate$AckReceiveNotification;->toBuilder()Lcom/netease/push/proto/nano/ClientSdkgate$AckReceiveNotification$Builder;
+
+    move-result-object v0
+
+    invoke-virtual {v0, p0}, Lcom/netease/push/proto/nano/ClientSdkgate$AckReceiveNotification$Builder;->mergeFrom(Lcom/netease/push/proto/nano/ClientSdkgate$AckReceiveNotification;)Lcom/netease/push/proto/nano/ClientSdkgate$AckReceiveNotification$Builder;
+
+    move-result-object p0
+
+    return-object p0
+.end method
+
+.method public static parseDelimitedFrom(Ljava/io/InputStream;)Lcom/netease/push/proto/nano/ClientSdkgate$AckReceiveNotification;
+    .locals 1
+    .annotation system Ldalvik/annotation/Throws;
+        value = {
+            Ljava/io/IOException;
+        }
+    .end annotation
+
+    .line 1
+    sget-object v0, Lcom/netease/push/proto/nano/ClientSdkgate$AckReceiveNotification;->PARSER:Lcom/google/protobuf/Y2;
+
+    .line 2
+    invoke-static {v0, p0}, Lcom/google/protobuf/a2;->parseDelimitedWithIOException(Lcom/google/protobuf/Y2;Ljava/io/InputStream;)Lcom/google/protobuf/L2;
+
+    move-result-object p0
+
+    check-cast p0, Lcom/netease/push/proto/nano/ClientSdkgate$AckReceiveNotification;
+
+    return-object p0
+.end method
+
+.method public static parseDelimitedFrom(Ljava/io/InputStream;Lcom/google/protobuf/z1;)Lcom/netease/push/proto/nano/ClientSdkgate$AckReceiveNotification;
+    .locals 1
+    .annotation system Ldalvik/annotation/Throws;
+        value = {
+            Ljava/io/IOException;
+        }
+    .end annotation
+
+    .line 3
+    sget-object v0, Lcom/netease/push/proto/nano/ClientSdkgate$AckReceiveNotification;->PARSER:Lcom/google/protobuf/Y2;
+
+    .line 4
+    invoke-static {v0, p0, p1}, Lcom/google/protobuf/a2;->parseDelimitedWithIOException(Lcom/google/protobuf/Y2;Ljava/io/InputStream;Lcom/google/protobuf/z1;)Lcom/google/protobuf/L2;
+
+    move-result-object p0
+
+    check-cast p0, Lcom/netease/push/proto/nano/ClientSdkgate$AckReceiveNotification;
+
+    return-object p0
+.end method
+
+.method public static parseFrom(Lcom/google/protobuf/o;)Lcom/netease/push/proto/nano/ClientSdkgate$AckReceiveNotification;
+    .locals 1
+    .annotation system Ldalvik/annotation/Throws;
+        value = {
+            Lcom/google/protobuf/m2;
+        }
+    .end annotation
+
+    .line 1
+    sget-object v0, Lcom/netease/push/proto/nano/ClientSdkgate$AckReceiveNotification;->PARSER:Lcom/google/protobuf/Y2;
+
+    invoke-interface {v0, p0}, Lcom/google/protobuf/Y2;->parseFrom(Lcom/google/protobuf/o;)Ljava/lang/Object;
+
+    move-result-object p0
+
+    check-cast p0, Lcom/netease/push/proto/nano/ClientSdkgate$AckReceiveNotification;
+
+    return-object p0
+.end method
+
+.method public static parseFrom(Lcom/google/protobuf/o;Lcom/google/protobuf/z1;)Lcom/netease/push/proto/nano/ClientSdkgate$AckReceiveNotification;
+    .locals 1
+    .annotation system Ldalvik/annotation/Throws;
+        value = {
+            Lcom/google/protobuf/m2;
+        }
+    .end annotation
+
+    .line 2
+    sget-object v0, Lcom/netease/push/proto/nano/ClientSdkgate$AckReceiveNotification;->PARSER:Lcom/google/protobuf/Y2;
+
+    invoke-interface {v0, p0, p1}, Lcom/google/protobuf/Y2;->parseFrom(Lcom/google/protobuf/o;Lcom/google/protobuf/z1;)Ljava/lang/Object;
+
+    move-result-object p0
+
+    check-cast p0, Lcom/netease/push/proto/nano/ClientSdkgate$AckReceiveNotification;
+
+    return-object p0
+.end method
+
+.method public static parseFrom(Lcom/google/protobuf/s;)Lcom/netease/push/proto/nano/ClientSdkgate$AckReceiveNotification;
+    .locals 1
+    .annotation system Ldalvik/annotation/Throws;
+        value = {
+            Ljava/io/IOException;
+        }
+    .end annotation
+
+    .line 9
+    sget-object v0, Lcom/netease/push/proto/nano/ClientSdkgate$AckReceiveNotification;->PARSER:Lcom/google/protobuf/Y2;
+
+    .line 10
+    invoke-static {v0, p0}, Lcom/google/protobuf/a2;->parseWithIOException(Lcom/google/protobuf/Y2;Lcom/google/protobuf/s;)Lcom/google/protobuf/L2;
+
+    move-result-object p0
+
+    check-cast p0, Lcom/netease/push/proto/nano/ClientSdkgate$AckReceiveNotification;
+
+    return-object p0
+.end method
+
+.method public static parseFrom(Lcom/google/protobuf/s;Lcom/google/protobuf/z1;)Lcom/netease/push/proto/nano/ClientSdkgate$AckReceiveNotification;
+    .locals 1
+    .annotation system Ldalvik/annotation/Throws;
+        value = {
+            Ljava/io/IOException;
+        }
+    .end annotation
+
+    .line 11
+    sget-object v0, Lcom/netease/push/proto/nano/ClientSdkgate$AckReceiveNotification;->PARSER:Lcom/google/protobuf/Y2;
+
+    .line 12
+    invoke-static {v0, p0, p1}, Lcom/google/protobuf/a2;->parseWithIOException(Lcom/google/protobuf/Y2;Lcom/google/protobuf/s;Lcom/google/protobuf/z1;)Lcom/google/protobuf/L2;
+
+    move-result-object p0
+
+    check-cast p0, Lcom/netease/push/proto/nano/ClientSdkgate$AckReceiveNotification;
+
+    return-object p0
+.end method
+
+.method public static parseFrom(Ljava/io/InputStream;)Lcom/netease/push/proto/nano/ClientSdkgate$AckReceiveNotification;
+    .locals 1
+    .annotation system Ldalvik/annotation/Throws;
+        value = {
+            Ljava/io/IOException;
+        }
+    .end annotation
+
+    .line 5
+    sget-object v0, Lcom/netease/push/proto/nano/ClientSdkgate$AckReceiveNotification;->PARSER:Lcom/google/protobuf/Y2;
+
+    .line 6
+    invoke-static {v0, p0}, Lcom/google/protobuf/a2;->parseWithIOException(Lcom/google/protobuf/Y2;Ljava/io/InputStream;)Lcom/google/protobuf/L2;
+
+    move-result-object p0
+
+    check-cast p0, Lcom/netease/push/proto/nano/ClientSdkgate$AckReceiveNotification;
+
+    return-object p0
+.end method
+
+.method public static parseFrom(Ljava/io/InputStream;Lcom/google/protobuf/z1;)Lcom/netease/push/proto/nano/ClientSdkgate$AckReceiveNotification;
+    .locals 1
+    .annotation system Ldalvik/annotation/Throws;
+        value = {
+            Ljava/io/IOException;
+        }
+    .end annotation
+
+    .line 7
+    sget-object v0, Lcom/netease/push/proto/nano/ClientSdkgate$AckReceiveNotification;->PARSER:Lcom/google/protobuf/Y2;
+
+    .line 8
+    invoke-static {v0, p0, p1}, Lcom/google/protobuf/a2;->parseWithIOException(Lcom/google/protobuf/Y2;Ljava/io/InputStream;Lcom/google/protobuf/z1;)Lcom/google/protobuf/L2;
+
+    move-result-object p0
+
+    check-cast p0, Lcom/netease/push/proto/nano/ClientSdkgate$AckReceiveNotification;
+
+    return-object p0
+.end method
+
+.method public static parseFrom([B)Lcom/netease/push/proto/nano/ClientSdkgate$AckReceiveNotification;
+    .locals 1
+    .annotation system Ldalvik/annotation/Throws;
+        value = {
+            Lcom/google/protobuf/m2;
+        }
+    .end annotation
+
+    .line 3
+    sget-object v0, Lcom/netease/push/proto/nano/ClientSdkgate$AckReceiveNotification;->PARSER:Lcom/google/protobuf/Y2;
+
+    invoke-interface {v0, p0}, Lcom/google/protobuf/Y2;->parseFrom([B)Ljava/lang/Object;
+
+    move-result-object p0
+
+    check-cast p0, Lcom/netease/push/proto/nano/ClientSdkgate$AckReceiveNotification;
+
+    return-object p0
+.end method
+
+.method public static parseFrom([BLcom/google/protobuf/z1;)Lcom/netease/push/proto/nano/ClientSdkgate$AckReceiveNotification;
+    .locals 1
+    .annotation system Ldalvik/annotation/Throws;
+        value = {
+            Lcom/google/protobuf/m2;
+        }
+    .end annotation
+
+    .line 4
+    sget-object v0, Lcom/netease/push/proto/nano/ClientSdkgate$AckReceiveNotification;->PARSER:Lcom/google/protobuf/Y2;
+
+    invoke-interface {v0, p0, p1}, Lcom/google/protobuf/Y2;->parseFrom([BLcom/google/protobuf/z1;)Ljava/lang/Object;
+
+    move-result-object p0
+
+    check-cast p0, Lcom/netease/push/proto/nano/ClientSdkgate$AckReceiveNotification;
+
+    return-object p0
+.end method
+
+.method public static parser()Lcom/google/protobuf/Y2;
+    .locals 1
+    .annotation system Ldalvik/annotation/Signature;
+        value = {
+            "()",
+            "Lcom/google/protobuf/Y2;"
+        }
+    .end annotation
+
+    .line 1
+    sget-object v0, Lcom/netease/push/proto/nano/ClientSdkgate$AckReceiveNotification;->PARSER:Lcom/google/protobuf/Y2;
+
+    .line 2
+    .line 3
+    return-object v0
+.end method
+
+
+# virtual methods
+.method public equals(Ljava/lang/Object;)Z
+    .locals 3
+
+    .line 1
+    const/4 v0, 0x1
+
+    .line 2
+    if-ne p1, p0, :cond_0
+
+    .line 3
+    .line 4
+    return v0
+
+    .line 5
+    :cond_0
+    instance-of v1, p1, Lcom/netease/push/proto/nano/ClientSdkgate$AckReceiveNotification;
+
+    .line 6
+    .line 7
+    if-nez v1, :cond_1
+
+    .line 8
+    .line 9
+    invoke-super {p0, p1}, Lcom/google/protobuf/c;->equals(Ljava/lang/Object;)Z
+
+    .line 10
+    .line 11
+    .line 12
+    move-result p1
+
+    .line 13
+    return p1
+
+    .line 14
+    :cond_1
+    check-cast p1, Lcom/netease/push/proto/nano/ClientSdkgate$AckReceiveNotification;
+
+    .line 15
+    .line 16
+    invoke-virtual {p0}, Lcom/netease/push/proto/nano/ClientSdkgate$AckReceiveNotification;->getPushIdsList()Lcom/google/protobuf/b3;
+
+    .line 17
+    .line 18
+    .line 19
+    move-result-object v1
+
+    .line 20
+    invoke-virtual {p1}, Lcom/netease/push/proto/nano/ClientSdkgate$AckReceiveNotification;->getPushIdsList()Lcom/google/protobuf/b3;
+
+    .line 21
+    .line 22
+    .line 23
+    move-result-object v2
+
+    .line 24
+    invoke-virtual {v1, v2}, Ljava/lang/Object;->equals(Ljava/lang/Object;)Z
+
+    .line 25
+    .line 26
+    .line 27
+    move-result v1
+
+    .line 28
+    const/4 v2, 0x0
+
+    .line 29
+    if-nez v1, :cond_2
+
+    .line 30
+    .line 31
+    return v2
+
+    .line 32
+    :cond_2
+    iget-object v1, p0, Lcom/google/protobuf/a2;->unknownFields:Lcom/google/protobuf/A3;
+
+    .line 33
+    .line 34
+    iget-object p1, p1, Lcom/google/protobuf/a2;->unknownFields:Lcom/google/protobuf/A3;
+
+    .line 35
+    .line 36
+    invoke-virtual {v1, p1}, Lcom/google/protobuf/A3;->equals(Ljava/lang/Object;)Z
+
+    .line 37
+    .line 38
+    .line 39
+    move-result p1
+
+    .line 40
+    if-nez p1, :cond_3
+
+    .line 41
+    .line 42
+    return v2
+
+    .line 43
+    :cond_3
+    return v0
+.end method
+
+.method public bridge synthetic getDefaultInstanceForType()Lcom/google/protobuf/L2;
+    .locals 1
+
+    .line 1
+    invoke-virtual {p0}, Lcom/netease/push/proto/nano/ClientSdkgate$AckReceiveNotification;->getDefaultInstanceForType()Lcom/netease/push/proto/nano/ClientSdkgate$AckReceiveNotification;
+
+    move-result-object v0
+
+    return-object v0
+.end method
+
+.method public bridge synthetic getDefaultInstanceForType()Lcom/google/protobuf/O2;
+    .locals 1
+
+    .line 2
+    invoke-virtual {p0}, Lcom/netease/push/proto/nano/ClientSdkgate$AckReceiveNotification;->getDefaultInstanceForType()Lcom/netease/push/proto/nano/ClientSdkgate$AckReceiveNotification;
+
+    move-result-object v0
+
+    return-object v0
+.end method
+
+.method public getDefaultInstanceForType()Lcom/netease/push/proto/nano/ClientSdkgate$AckReceiveNotification;
+    .locals 1
+
+    .line 3
+    sget-object v0, Lcom/netease/push/proto/nano/ClientSdkgate$AckReceiveNotification;->DEFAULT_INSTANCE:Lcom/netease/push/proto/nano/ClientSdkgate$AckReceiveNotification;
+
+    return-object v0
+.end method
+
+.method public getParserForType()Lcom/google/protobuf/Y2;
+    .locals 1
+    .annotation system Ldalvik/annotation/Signature;
+        value = {
+            "()",
+            "Lcom/google/protobuf/Y2;"
+        }
+    .end annotation
+
+    .line 1
+    sget-object v0, Lcom/netease/push/proto/nano/ClientSdkgate$AckReceiveNotification;->PARSER:Lcom/google/protobuf/Y2;
+
+    .line 2
+    .line 3
+    return-object v0
+.end method
+
+.method public getPushIds(I)Ljava/lang/String;
+    .locals 1
+
+    .line 1
+    iget-object v0, p0, Lcom/netease/push/proto/nano/ClientSdkgate$AckReceiveNotification;->pushIds_:Lcom/google/protobuf/s2;
+
+    .line 2
+    .line 3
+    invoke-interface {v0, p1}, Ljava/util/List;->get(I)Ljava/lang/Object;
+
+    .line 4
+    .line 5
+    .line 6
+    move-result-object p1
+
+    .line 7
+    check-cast p1, Ljava/lang/String;
+
+    .line 8
+    .line 9
+    return-object p1
+.end method
+
+.method public getPushIdsBytes(I)Lcom/google/protobuf/o;
+    .locals 1
+
+    .line 1
+    iget-object v0, p0, Lcom/netease/push/proto/nano/ClientSdkgate$AckReceiveNotification;->pushIds_:Lcom/google/protobuf/s2;
+
+    .line 2
+    .line 3
+    invoke-interface {v0, p1}, Lcom/google/protobuf/s2;->i(I)Lcom/google/protobuf/o;
+
+    .line 4
+    .line 5
+    .line 6
+    move-result-object p1
+
+    .line 7
+    return-object p1
+.end method
+
+.method public getPushIdsCount()I
+    .locals 1
+
+    .line 1
+    iget-object v0, p0, Lcom/netease/push/proto/nano/ClientSdkgate$AckReceiveNotification;->pushIds_:Lcom/google/protobuf/s2;
+
+    .line 2
+    .line 3
+    invoke-interface {v0}, Ljava/util/List;->size()I
+
+    .line 4
+    .line 5
+    .line 6
+    move-result v0
+
+    .line 7
+    return v0
+.end method
+
+.method public getPushIdsList()Lcom/google/protobuf/b3;
+    .locals 1
+
+    .line 2
+    iget-object v0, p0, Lcom/netease/push/proto/nano/ClientSdkgate$AckReceiveNotification;->pushIds_:Lcom/google/protobuf/s2;
+
+    return-object v0
+.end method
+
+.method public bridge synthetic getPushIdsList()Ljava/util/List;
+    .locals 1
+
+    .line 1
+    invoke-virtual {p0}, Lcom/netease/push/proto/nano/ClientSdkgate$AckReceiveNotification;->getPushIdsList()Lcom/google/protobuf/b3;
+
+    move-result-object v0
+
+    return-object v0
+.end method
+
+.method public getSerializedSize()I
+    .locals 3
+
+    .line 1
+    iget v0, p0, Lcom/google/protobuf/c;->memoizedSize:I
+
+    .line 2
+    .line 3
+    const/4 v1, -0x1
+
+    .line 4
+    if-eq v0, v1, :cond_0
+
+    .line 5
+    .line 6
+    return v0
+
+    .line 7
+    :cond_0
+    const/4 v0, 0x0
+
+    .line 8
+    move v1, v0
+
+    .line 9
+    :goto_0
+    iget-object v2, p0, Lcom/netease/push/proto/nano/ClientSdkgate$AckReceiveNotification;->pushIds_:Lcom/google/protobuf/s2;
+
+    .line 10
+    .line 11
+    invoke-interface {v2}, Ljava/util/List;->size()I
+
+    .line 12
+    .line 13
+    .line 14
+    move-result v2
+
+    .line 15
+    if-ge v0, v2, :cond_1
+
+    .line 16
+    .line 17
+    iget-object v2, p0, Lcom/netease/push/proto/nano/ClientSdkgate$AckReceiveNotification;->pushIds_:Lcom/google/protobuf/s2;
+
+    .line 18
+    .line 19
+    invoke-interface {v2, v0}, Lcom/google/protobuf/s2;->v(I)Ljava/lang/Object;
+
+    .line 20
+    .line 21
+    .line 22
+    move-result-object v2
+
+    .line 23
+    invoke-static {v2}, Lcom/google/protobuf/a2;->computeStringSizeNoTag(Ljava/lang/Object;)I
+
+    .line 24
+    .line 25
+    .line 26
+    move-result v2
+
+    .line 27
+    add-int/2addr v1, v2
+
+    .line 28
+    add-int/lit8 v0, v0, 0x1
+
+    .line 29
+    .line 30
+    goto :goto_0
+
+    .line 31
+    :cond_1
+    invoke-virtual {p0}, Lcom/netease/push/proto/nano/ClientSdkgate$AckReceiveNotification;->getPushIdsList()Lcom/google/protobuf/b3;
+
+    .line 32
+    .line 33
+    .line 34
+    move-result-object v0
+
+    .line 35
+    invoke-interface {v0}, Ljava/util/List;->size()I
+
+    .line 36
+    .line 37
+    .line 38
+    move-result v0
+
+    .line 39
+    add-int/2addr v0, v1
+
+    .line 40
+    iget-object v1, p0, Lcom/google/protobuf/a2;->unknownFields:Lcom/google/protobuf/A3;
+
+    .line 41
+    .line 42
+    invoke-virtual {v1}, Lcom/google/protobuf/A3;->getSerializedSize()I
+
+    .line 43
+    .line 44
+    .line 45
+    move-result v1
+
+    .line 46
+    add-int/2addr v1, v0
+
+    .line 47
+    iput v1, p0, Lcom/google/protobuf/c;->memoizedSize:I
+
+    .line 48
+    .line 49
+    return v1
+.end method
+
+.method public final getUnknownFields()Lcom/google/protobuf/A3;
+    .locals 1
+
+    .line 1
+    iget-object v0, p0, Lcom/google/protobuf/a2;->unknownFields:Lcom/google/protobuf/A3;
+
+    .line 2
+    .line 3
+    return-object v0
+.end method
+
+.method public hashCode()I
+    .locals 4
+
+    .line 1
+    iget v0, p0, Lcom/google/protobuf/f;->memoizedHashCode:I
+
+    .line 2
+    .line 3
+    if-eqz v0, :cond_0
+
+    .line 4
+    .line 5
+    return v0
+
+    .line 6
+    :cond_0
+    invoke-static {}, Lcom/netease/push/proto/nano/ClientSdkgate$AckReceiveNotification;->getDescriptor()Lcom/google/protobuf/a1;
+
+    .line 7
+    .line 8
+    .line 9
+    move-result-object v0
+
+    .line 10
+    invoke-virtual {v0}, Ljava/lang/Object;->hashCode()I
+
+    .line 11
+    .line 12
+    .line 13
+    move-result v0
+
+    .line 14
+    add-int/lit16 v0, v0, 0x30b
+
+    .line 15
+    .line 16
+    invoke-virtual {p0}, Lcom/netease/push/proto/nano/ClientSdkgate$AckReceiveNotification;->getPushIdsCount()I
+
+    .line 17
+    .line 18
+    .line 19
+    move-result v1
+
+    .line 20
+    if-lez v1, :cond_1
+
+    .line 21
+    .line 22
+    const/4 v1, 0x1
+
+    .line 23
+    const/16 v2, 0x35
+
+    .line 24
+    .line 25
+    const/16 v3, 0x25
+
+    .line 26
+    .line 27
+    invoke-static {v0, v3, v1, v2}, LZ/a;->d(IIII)I
+
+    .line 28
+    .line 29
+    .line 30
+    move-result v0
+
+    .line 31
+    invoke-virtual {p0}, Lcom/netease/push/proto/nano/ClientSdkgate$AckReceiveNotification;->getPushIdsList()Lcom/google/protobuf/b3;
+
+    .line 32
+    .line 33
+    .line 34
+    move-result-object v1
+
+    .line 35
+    invoke-virtual {v1}, Ljava/lang/Object;->hashCode()I
+
+    .line 36
+    .line 37
+    .line 38
+    move-result v1
+
+    .line 39
+    add-int/2addr v0, v1
+
+    .line 40
+    :cond_1
+    mul-int/lit8 v0, v0, 0x1d
+
+    .line 41
+    .line 42
+    iget-object v1, p0, Lcom/google/protobuf/a2;->unknownFields:Lcom/google/protobuf/A3;
+
+    .line 43
+    .line 44
+    invoke-virtual {v1}, Lcom/google/protobuf/A3;->hashCode()I
+
+    .line 45
+    .line 46
+    .line 47
+    move-result v1
+
+    .line 48
+    add-int/2addr v1, v0
+
+    .line 49
+    iput v1, p0, Lcom/google/protobuf/f;->memoizedHashCode:I
+
+    .line 50
+    .line 51
+    return v1
+.end method
+
+.method public internalGetFieldAccessorTable()Lcom/google/protobuf/Y1;
+    .locals 3
+
+    .line 1
+    invoke-static {}, Lcom/netease/push/proto/nano/ClientSdkgate;->access$24000()Lcom/google/protobuf/Y1;
+
+    .line 2
+    .line 3
+    .line 4
+    move-result-object v0
+
+    .line 5
+    const-class v1, Lcom/netease/push/proto/nano/ClientSdkgate$AckReceiveNotification;
+
+    .line 6
+    .line 7
+    const-class v2, Lcom/netease/push/proto/nano/ClientSdkgate$AckReceiveNotification$Builder;
+
+    .line 8
+    .line 9
+    invoke-virtual {v0, v1, v2}, Lcom/google/protobuf/Y1;->c(Ljava/lang/Class;Ljava/lang/Class;)V
+
+    .line 10
+    .line 11
+    .line 12
+    return-object v0
+.end method
+
+.method public final isInitialized()Z
+    .locals 2
+
+    .line 1
+    iget-byte v0, p0, Lcom/netease/push/proto/nano/ClientSdkgate$AckReceiveNotification;->memoizedIsInitialized:B
+
+    .line 2
+    .line 3
+    const/4 v1, 0x1
+
+    .line 4
+    if-ne v0, v1, :cond_0
+
+    .line 5
+    .line 6
+    return v1
+
+    .line 7
+    :cond_0
+    if-nez v0, :cond_1
+
+    .line 8
+    .line 9
+    const/4 v0, 0x0
+
+    .line 10
+    return v0
+
+    .line 11
+    :cond_1
+    iput-byte v1, p0, Lcom/netease/push/proto/nano/ClientSdkgate$AckReceiveNotification;->memoizedIsInitialized:B
+
+    .line 12
+    .line 13
+    return v1
+.end method
+
+.method public bridge synthetic newBuilderForType()Lcom/google/protobuf/K2;
+    .locals 1
+
+    .line 1
+    invoke-virtual {p0}, Lcom/netease/push/proto/nano/ClientSdkgate$AckReceiveNotification;->newBuilderForType()Lcom/netease/push/proto/nano/ClientSdkgate$AckReceiveNotification$Builder;
+
+    move-result-object v0
+
+    return-object v0
+.end method
+
+.method public bridge synthetic newBuilderForType(Lcom/google/protobuf/O1;)Lcom/google/protobuf/K2;
+    .locals 0
+
+    .line 2
+    invoke-virtual {p0, p1}, Lcom/netease/push/proto/nano/ClientSdkgate$AckReceiveNotification;->newBuilderForType(Lcom/google/protobuf/O1;)Lcom/netease/push/proto/nano/ClientSdkgate$AckReceiveNotification$Builder;
+
+    move-result-object p1
+
+    return-object p1
+.end method
+
+.method public bridge synthetic newBuilderForType()Lcom/google/protobuf/N2;
+    .locals 1
+
+    .line 3
+    invoke-virtual {p0}, Lcom/netease/push/proto/nano/ClientSdkgate$AckReceiveNotification;->newBuilderForType()Lcom/netease/push/proto/nano/ClientSdkgate$AckReceiveNotification$Builder;
+
+    move-result-object v0
+
+    return-object v0
+.end method
+
+.method public newBuilderForType()Lcom/netease/push/proto/nano/ClientSdkgate$AckReceiveNotification$Builder;
+    .locals 1
+
+    .line 4
+    invoke-static {}, Lcom/netease/push/proto/nano/ClientSdkgate$AckReceiveNotification;->newBuilder()Lcom/netease/push/proto/nano/ClientSdkgate$AckReceiveNotification$Builder;
+
+    move-result-object v0
+
+    return-object v0
+.end method
+
+.method public newBuilderForType(Lcom/google/protobuf/O1;)Lcom/netease/push/proto/nano/ClientSdkgate$AckReceiveNotification$Builder;
+    .locals 2
+
+    .line 5
+    new-instance v0, Lcom/netease/push/proto/nano/ClientSdkgate$AckReceiveNotification$Builder;
+
+    const/4 v1, 0x0
+
+    invoke-direct {v0, p1, v1}, Lcom/netease/push/proto/nano/ClientSdkgate$AckReceiveNotification$Builder;-><init>(Lcom/google/protobuf/O1;Lcom/netease/push/proto/nano/ClientSdkgate$1;)V
+
+    return-object v0
+.end method
+
+.method public bridge synthetic toBuilder()Lcom/google/protobuf/K2;
+    .locals 1
+
+    .line 1
+    invoke-virtual {p0}, Lcom/netease/push/proto/nano/ClientSdkgate$AckReceiveNotification;->toBuilder()Lcom/netease/push/proto/nano/ClientSdkgate$AckReceiveNotification$Builder;
+
+    move-result-object v0
+
+    return-object v0
+.end method
+
+.method public bridge synthetic toBuilder()Lcom/google/protobuf/N2;
+    .locals 1
+
+    .line 2
+    invoke-virtual {p0}, Lcom/netease/push/proto/nano/ClientSdkgate$AckReceiveNotification;->toBuilder()Lcom/netease/push/proto/nano/ClientSdkgate$AckReceiveNotification$Builder;
+
+    move-result-object v0
+
+    return-object v0
+.end method
+
+.method public toBuilder()Lcom/netease/push/proto/nano/ClientSdkgate$AckReceiveNotification$Builder;
+    .locals 2
+
+    .line 3
+    sget-object v0, Lcom/netease/push/proto/nano/ClientSdkgate$AckReceiveNotification;->DEFAULT_INSTANCE:Lcom/netease/push/proto/nano/ClientSdkgate$AckReceiveNotification;
+
+    const/4 v1, 0x0
+
+    if-ne p0, v0, :cond_0
+
+    .line 4
+    new-instance v0, Lcom/netease/push/proto/nano/ClientSdkgate$AckReceiveNotification$Builder;
+
+    invoke-direct {v0, v1}, Lcom/netease/push/proto/nano/ClientSdkgate$AckReceiveNotification$Builder;-><init>(Lcom/netease/push/proto/nano/ClientSdkgate$1;)V
+
+    return-object v0
+
+    :cond_0
+    new-instance v0, Lcom/netease/push/proto/nano/ClientSdkgate$AckReceiveNotification$Builder;
+
+    invoke-direct {v0, v1}, Lcom/netease/push/proto/nano/ClientSdkgate$AckReceiveNotification$Builder;-><init>(Lcom/netease/push/proto/nano/ClientSdkgate$1;)V
+
+    invoke-virtual {v0, p0}, Lcom/netease/push/proto/nano/ClientSdkgate$AckReceiveNotification$Builder;->mergeFrom(Lcom/netease/push/proto/nano/ClientSdkgate$AckReceiveNotification;)Lcom/netease/push/proto/nano/ClientSdkgate$AckReceiveNotification$Builder;
+
+    move-result-object v0
+
+    return-object v0
+.end method
+
+.method public writeTo(Lcom/google/protobuf/w;)V
+    .locals 3
+    .annotation system Ldalvik/annotation/Throws;
+        value = {
+            Ljava/io/IOException;
+        }
+    .end annotation
+
+    .line 1
+    const/4 v0, 0x0
+
+    .line 2
+    :goto_0
+    iget-object v1, p0, Lcom/netease/push/proto/nano/ClientSdkgate$AckReceiveNotification;->pushIds_:Lcom/google/protobuf/s2;
+
+    .line 3
+    .line 4
+    invoke-interface {v1}, Ljava/util/List;->size()I
+
+    .line 5
+    .line 6
+    .line 7
+    move-result v1
+
+    .line 8
+    if-ge v0, v1, :cond_0
+
+    .line 9
+    .line 10
+    iget-object v1, p0, Lcom/netease/push/proto/nano/ClientSdkgate$AckReceiveNotification;->pushIds_:Lcom/google/protobuf/s2;
+
+    .line 11
+    .line 12
+    invoke-interface {v1, v0}, Lcom/google/protobuf/s2;->v(I)Ljava/lang/Object;
+
+    .line 13
+    .line 14
+    .line 15
+    move-result-object v1
+
+    .line 16
+    const/4 v2, 0x1
+
+    .line 17
+    invoke-static {p1, v2, v1}, Lcom/google/protobuf/a2;->writeString(Lcom/google/protobuf/w;ILjava/lang/Object;)V
+
+    .line 18
+    .line 19
+    .line 20
+    add-int/lit8 v0, v0, 0x1
+
+    .line 21
+    .line 22
+    goto :goto_0
+
+    .line 23
+    :cond_0
+    iget-object v0, p0, Lcom/google/protobuf/a2;->unknownFields:Lcom/google/protobuf/A3;
+
+    .line 24
+    .line 25
+    invoke-virtual {v0, p1}, Lcom/google/protobuf/A3;->writeTo(Lcom/google/protobuf/w;)V
+
+    .line 26
+    .line 27
+    .line 28
+    return-void
+.end method

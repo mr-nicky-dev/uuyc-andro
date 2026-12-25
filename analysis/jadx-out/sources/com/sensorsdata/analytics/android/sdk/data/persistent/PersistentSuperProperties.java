@@ -1,0 +1,34 @@
+package com.sensorsdata.analytics.android.sdk.data.persistent;
+
+import com.sensorsdata.analytics.android.sdk.SALog;
+import com.sensorsdata.analytics.android.sdk.data.adapter.DbParams;
+import org.json.JSONException;
+import org.json.JSONObject;
+
+/* JADX INFO: compiled from: r8-map-id-035cb487916edeaaee7339433aa138750c0722929ddf6d289535f1966af777f9 */
+/* JADX INFO: loaded from: classes2.dex */
+public class PersistentSuperProperties extends PersistentIdentity<JSONObject> {
+    public PersistentSuperProperties() {
+        super(DbParams.PersistentName.SUPER_PROPERTIES, new PersistentIdentity.PersistentSerializer<JSONObject>() { // from class: com.sensorsdata.analytics.android.sdk.data.persistent.PersistentSuperProperties.1
+            @Override // com.sensorsdata.analytics.android.sdk.data.persistent.PersistentIdentity.PersistentSerializer
+            public JSONObject create() {
+                return new JSONObject();
+            }
+
+            @Override // com.sensorsdata.analytics.android.sdk.data.persistent.PersistentIdentity.PersistentSerializer
+            public JSONObject load(String str) {
+                try {
+                    return new JSONObject(str);
+                } catch (JSONException e5) {
+                    SALog.d("Persistent", "failed to load SuperProperties from SharedPreferences.", e5);
+                    return new JSONObject();
+                }
+            }
+
+            @Override // com.sensorsdata.analytics.android.sdk.data.persistent.PersistentIdentity.PersistentSerializer
+            public String save(JSONObject jSONObject) {
+                return jSONObject == null ? create().toString() : jSONObject.toString();
+            }
+        });
+    }
+}

@@ -1,0 +1,3 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.appcompat.widget.AppCompatTextView android:textSize="14.0sp" android:textColor="@color/text_tab_selector" android:gravity="center" android:id="@id/tabTv" android:background="@drawable/qk" android:layout_width="match_parent" android:layout_height="40.0dp"
+  xmlns:android="http://schemas.android.com/apk/res/android" />

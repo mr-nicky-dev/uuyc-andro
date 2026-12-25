@@ -1,0 +1,278 @@
+.class public final Lcom/vivo/push/model/a;
+.super Ljava/lang/Object;
+.source "r8-map-id-035cb487916edeaaee7339433aa138750c0722929ddf6d289535f1966af777f9"
+
+
+# instance fields
+.field private a:Ljava/lang/String;
+
+.field private b:J
+
+.field private c:I
+
+.field private d:Ljava/lang/String;
+
+.field private e:Z
+
+.field private f:Z
+
+
+# direct methods
+.method public constructor <init>(Ljava/lang/String;)V
+    .locals 2
+
+    .line 1
+    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
+
+    .line 2
+    .line 3
+    .line 4
+    const-wide/16 v0, -0x1
+
+    .line 5
+    .line 6
+    iput-wide v0, p0, Lcom/vivo/push/model/a;->b:J
+
+    .line 7
+    .line 8
+    const/4 v0, -0x1
+
+    .line 9
+    iput v0, p0, Lcom/vivo/push/model/a;->c:I
+
+    .line 10
+    .line 11
+    const/4 v0, 0x0
+
+    .line 12
+    iput-boolean v0, p0, Lcom/vivo/push/model/a;->e:Z
+
+    .line 13
+    .line 14
+    iput-boolean v0, p0, Lcom/vivo/push/model/a;->f:Z
+
+    .line 15
+    .line 16
+    invoke-static {p1}, Landroid/text/TextUtils;->isEmpty(Ljava/lang/CharSequence;)Z
+
+    .line 17
+    .line 18
+    .line 19
+    move-result v0
+
+    .line 20
+    if-nez v0, :cond_0
+
+    .line 21
+    .line 22
+    iput-object p1, p0, Lcom/vivo/push/model/a;->a:Ljava/lang/String;
+
+    .line 23
+    .line 24
+    return-void
+
+    .line 25
+    :cond_0
+    new-instance p1, Ljava/lang/IllegalAccessError;
+
+    .line 26
+    .line 27
+    const-string v0, "PushPackageInfo need a non-null pkgName."
+
+    .line 28
+    .line 29
+    invoke-direct {p1, v0}, Ljava/lang/IllegalAccessError;-><init>(Ljava/lang/String;)V
+
+    .line 30
+    .line 31
+    .line 32
+    throw p1
+.end method
+
+
+# virtual methods
+.method public final a()Ljava/lang/String;
+    .locals 1
+
+    .line 1
+    iget-object v0, p0, Lcom/vivo/push/model/a;->a:Ljava/lang/String;
+
+    return-object v0
+.end method
+
+.method public final a(I)V
+    .locals 0
+
+    .line 4
+    iput p1, p0, Lcom/vivo/push/model/a;->c:I
+
+    return-void
+.end method
+
+.method public final a(J)V
+    .locals 0
+
+    .line 2
+    iput-wide p1, p0, Lcom/vivo/push/model/a;->b:J
+
+    return-void
+.end method
+
+.method public final a(Ljava/lang/String;)V
+    .locals 0
+
+    .line 5
+    iput-object p1, p0, Lcom/vivo/push/model/a;->d:Ljava/lang/String;
+
+    return-void
+.end method
+
+.method public final a(Z)V
+    .locals 0
+
+    .line 3
+    iput-boolean p1, p0, Lcom/vivo/push/model/a;->f:Z
+
+    return-void
+.end method
+
+.method public final b()J
+    .locals 2
+
+    .line 1
+    iget-wide v0, p0, Lcom/vivo/push/model/a;->b:J
+
+    .line 2
+    .line 3
+    return-wide v0
+.end method
+
+.method public final c()Z
+    .locals 1
+
+    .line 1
+    iget-boolean v0, p0, Lcom/vivo/push/model/a;->e:Z
+
+    .line 2
+    .line 3
+    return v0
+.end method
+
+.method public final d()Z
+    .locals 1
+
+    .line 1
+    iget-boolean v0, p0, Lcom/vivo/push/model/a;->f:Z
+
+    .line 2
+    .line 3
+    return v0
+.end method
+
+.method public final toString()Ljava/lang/String;
+    .locals 3
+
+    .line 1
+    new-instance v0, Ljava/lang/StringBuilder;
+
+    .line 2
+    .line 3
+    const-string v1, "PushPackageInfo{mPackageName="
+
+    .line 4
+    .line 5
+    invoke-direct {v0, v1}, Ljava/lang/StringBuilder;-><init>(Ljava/lang/String;)V
+
+    .line 6
+    .line 7
+    .line 8
+    iget-object v1, p0, Lcom/vivo/push/model/a;->a:Ljava/lang/String;
+
+    .line 9
+    .line 10
+    invoke-virtual {v0, v1}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
+
+    .line 11
+    .line 12
+    .line 13
+    const-string v1, ", mPushVersion="
+
+    .line 14
+    .line 15
+    invoke-virtual {v0, v1}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
+
+    .line 16
+    .line 17
+    .line 18
+    iget-wide v1, p0, Lcom/vivo/push/model/a;->b:J
+
+    .line 19
+    .line 20
+    invoke-virtual {v0, v1, v2}, Ljava/lang/StringBuilder;->append(J)Ljava/lang/StringBuilder;
+
+    .line 21
+    .line 22
+    .line 23
+    const-string v1, ", mPackageVersion="
+
+    .line 24
+    .line 25
+    invoke-virtual {v0, v1}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
+
+    .line 26
+    .line 27
+    .line 28
+    iget v1, p0, Lcom/vivo/push/model/a;->c:I
+
+    .line 29
+    .line 30
+    invoke-virtual {v0, v1}, Ljava/lang/StringBuilder;->append(I)Ljava/lang/StringBuilder;
+
+    .line 31
+    .line 32
+    .line 33
+    const-string v1, ", mInBlackList="
+
+    .line 34
+    .line 35
+    invoke-virtual {v0, v1}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
+
+    .line 36
+    .line 37
+    .line 38
+    iget-boolean v1, p0, Lcom/vivo/push/model/a;->e:Z
+
+    .line 39
+    .line 40
+    invoke-virtual {v0, v1}, Ljava/lang/StringBuilder;->append(Z)Ljava/lang/StringBuilder;
+
+    .line 41
+    .line 42
+    .line 43
+    const-string v1, ", mPushEnable="
+
+    .line 44
+    .line 45
+    invoke-virtual {v0, v1}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
+
+    .line 46
+    .line 47
+    .line 48
+    iget-boolean v1, p0, Lcom/vivo/push/model/a;->f:Z
+
+    .line 49
+    .line 50
+    const-string v2, "}"
+
+    .line 51
+    .line 52
+    invoke-static {v0, v1, v2}, LH/b;->k(Ljava/lang/StringBuilder;ZLjava/lang/String;)Ljava/lang/String;
+
+    .line 53
+    .line 54
+    .line 55
+    move-result-object v0
+
+    .line 56
+    return-object v0
+.end method

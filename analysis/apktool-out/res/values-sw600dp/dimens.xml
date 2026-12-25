@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <dimen name="mz">24.0dp</dimen>
+    <dimen name="vw">80.0dp</dimen>
+    <dimen name="ot">64.0dp</dimen>
+    <dimen name="ty">8.0dp</dimen>
+    <dimen name="v5">8.0dp</dimen>
+    <dimen name="jh">580.0dp</dimen>
+    <dimen name="vu">320.0dp</dimen>
+    <dimen name="ij">0.0dp</dimen>
+    <dimen name="e4">2.0dp</dimen>
+    <dimen name="a1">576.0dp</dimen>
+    <dimen name="e8">320.0dp</dimen>
+    <dimen name="p2">@dimen/ss</dimen>
+    <dimen name="am">160.0dp</dimen>
+    <dimen name="ks">64.0dp</dimen>
+    <dimen name="jy">64.0dp</dimen>
+</resources>

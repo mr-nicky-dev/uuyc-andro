@@ -1,0 +1,81 @@
+.class public final Landroidx/fragment/app/n0;
+.super Ljava/lang/Object;
+.source "r8-map-id-035cb487916edeaaee7339433aa138750c0722929ddf6d289535f1966af777f9"
+
+
+# instance fields
+.field public a:I
+
+.field public b:Landroidx/fragment/app/Fragment;
+
+.field public c:Z
+
+.field public d:I
+
+.field public e:I
+
+.field public f:I
+
+.field public g:I
+
+.field public h:Landroidx/lifecycle/o;
+
+.field public i:Landroidx/lifecycle/o;
+
+
+# direct methods
+.method public constructor <init>(IILandroidx/fragment/app/Fragment;)V
+    .locals 0
+
+    .line 7
+    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
+
+    .line 8
+    iput p1, p0, Landroidx/fragment/app/n0;->a:I
+
+    .line 9
+    iput-object p3, p0, Landroidx/fragment/app/n0;->b:Landroidx/fragment/app/Fragment;
+
+    const/4 p1, 0x1
+
+    .line 10
+    iput-boolean p1, p0, Landroidx/fragment/app/n0;->c:Z
+
+    .line 11
+    sget-object p1, Landroidx/lifecycle/o;->e:Landroidx/lifecycle/o;
+
+    iput-object p1, p0, Landroidx/fragment/app/n0;->h:Landroidx/lifecycle/o;
+
+    .line 12
+    iput-object p1, p0, Landroidx/fragment/app/n0;->i:Landroidx/lifecycle/o;
+
+    return-void
+.end method
+
+.method public constructor <init>(Landroidx/fragment/app/Fragment;I)V
+    .locals 0
+
+    .line 1
+    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
+
+    .line 2
+    iput p2, p0, Landroidx/fragment/app/n0;->a:I
+
+    .line 3
+    iput-object p1, p0, Landroidx/fragment/app/n0;->b:Landroidx/fragment/app/Fragment;
+
+    const/4 p1, 0x0
+
+    .line 4
+    iput-boolean p1, p0, Landroidx/fragment/app/n0;->c:Z
+
+    .line 5
+    sget-object p1, Landroidx/lifecycle/o;->e:Landroidx/lifecycle/o;
+
+    iput-object p1, p0, Landroidx/fragment/app/n0;->h:Landroidx/lifecycle/o;
+
+    .line 6
+    iput-object p1, p0, Landroidx/fragment/app/n0;->i:Landroidx/lifecycle/o;
+
+    return-void
+.end method

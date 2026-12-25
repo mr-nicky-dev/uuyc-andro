@@ -1,0 +1,12 @@
+package com.sensorsdata.analytics.android.sdk.visual.constant;
+
+/* JADX INFO: compiled from: r8-map-id-035cb487916edeaaee7339433aa138750c0722929ddf6d289535f1966af777f9 */
+/* JADX INFO: loaded from: classes2.dex */
+public class VisualConstants {
+    public static final String APP_CLICK_EVENT_NAME = "$AppClick";
+    public static final String ELEMENT_PATH = "$element_path";
+    public static final String ELEMENT_POSITION = "$element_position";
+    public static final String ELEMENT_SELECTOR = "$element_selector";
+    public static final String SCREEN_NAME = "$screen_name";
+    public static final String WEB_CLICK_EVENT_NAME = "$WebClick";
+}

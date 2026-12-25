@@ -1,0 +1,163 @@
+package com.xiaomi.push.service;
+
+import android.content.Context;
+import android.content.SharedPreferences;
+import android.text.TextUtils;
+import java.util.ArrayList;
+import java.util.List;
+
+/* JADX INFO: compiled from: r8-map-id-035cb487916edeaaee7339433aa138750c0722929ddf6d289535f1966af777f9 */
+/* JADX INFO: loaded from: classes2.dex */
+public class x {
+
+    /* JADX INFO: renamed from: a, reason: collision with root package name */
+    private static x f32256a;
+
+    /* JADX INFO: renamed from: a, reason: collision with other field name */
+    private Context f1023a;
+
+    /* JADX INFO: renamed from: a, reason: collision with other field name */
+    private List<String> f1024a = new ArrayList();
+
+    /* JADX INFO: renamed from: b, reason: collision with root package name */
+    private final List<String> f32257b = new ArrayList();
+
+    /* JADX INFO: renamed from: c, reason: collision with root package name */
+    private final List<String> f32258c = new ArrayList();
+
+    private x(Context context) {
+        Context applicationContext = context.getApplicationContext();
+        this.f1023a = applicationContext;
+        if (applicationContext == null) {
+            this.f1023a = context;
+        }
+        SharedPreferences sharedPreferences = this.f1023a.getSharedPreferences("mipush_app_info", 0);
+        for (String str : sharedPreferences.getString("unregistered_pkg_names", "").split(",")) {
+            if (TextUtils.isEmpty(str)) {
+                this.f1024a.add(str);
+            }
+        }
+        for (String str2 : sharedPreferences.getString("disable_push_pkg_names", "").split(",")) {
+            if (!TextUtils.isEmpty(str2)) {
+                this.f32257b.add(str2);
+            }
+        }
+        for (String str3 : sharedPreferences.getString("disable_push_pkg_names_cache", "").split(",")) {
+            if (!TextUtils.isEmpty(str3)) {
+                this.f32258c.add(str3);
+            }
+        }
+    }
+
+    public static x a(Context context) {
+        if (f32256a == null) {
+            f32256a = new x(context);
+        }
+        return f32256a;
+    }
+
+    /* JADX INFO: renamed from: b, reason: collision with other method in class */
+    public boolean m876b(String str) {
+        boolean zContains;
+        synchronized (this.f32257b) {
+            zContains = this.f32257b.contains(str);
+        }
+        return zContains;
+    }
+
+    /* JADX INFO: renamed from: c, reason: collision with other method in class */
+    public boolean m877c(String str) {
+        boolean zContains;
+        synchronized (this.f32258c) {
+            zContains = this.f32258c.contains(str);
+        }
+        return zContains;
+    }
+
+    public void d(String str) {
+        synchronized (this.f1024a) {
+            try {
+                if (this.f1024a.contains(str)) {
+                    this.f1024a.remove(str);
+                    this.f1023a.getSharedPreferences("mipush_app_info", 0).edit().putString("unregistered_pkg_names", com.xiaomi.push.bo.a(this.f1024a, ",")).commit();
+                }
+            } catch (Throwable th) {
+                throw th;
+            }
+        }
+    }
+
+    public void e(String str) {
+        synchronized (this.f32257b) {
+            try {
+                if (this.f32257b.contains(str)) {
+                    this.f32257b.remove(str);
+                    this.f1023a.getSharedPreferences("mipush_app_info", 0).edit().putString("disable_push_pkg_names", com.xiaomi.push.bo.a(this.f32257b, ",")).commit();
+                }
+            } catch (Throwable th) {
+                throw th;
+            }
+        }
+    }
+
+    public void f(String str) {
+        synchronized (this.f32258c) {
+            try {
+                if (this.f32258c.contains(str)) {
+                    this.f32258c.remove(str);
+                    this.f1023a.getSharedPreferences("mipush_app_info", 0).edit().putString("disable_push_pkg_names_cache", com.xiaomi.push.bo.a(this.f32258c, ",")).commit();
+                }
+            } catch (Throwable th) {
+                throw th;
+            }
+        }
+    }
+
+    /* JADX INFO: renamed from: a, reason: collision with other method in class */
+    public boolean m875a(String str) {
+        boolean zContains;
+        synchronized (this.f1024a) {
+            zContains = this.f1024a.contains(str);
+        }
+        return zContains;
+    }
+
+    public void b(String str) {
+        synchronized (this.f32257b) {
+            try {
+                if (!this.f32257b.contains(str)) {
+                    this.f32257b.add(str);
+                    this.f1023a.getSharedPreferences("mipush_app_info", 0).edit().putString("disable_push_pkg_names", com.xiaomi.push.bo.a(this.f32257b, ",")).commit();
+                }
+            } catch (Throwable th) {
+                throw th;
+            }
+        }
+    }
+
+    public void c(String str) {
+        synchronized (this.f32258c) {
+            try {
+                if (!this.f32258c.contains(str)) {
+                    this.f32258c.add(str);
+                    this.f1023a.getSharedPreferences("mipush_app_info", 0).edit().putString("disable_push_pkg_names_cache", com.xiaomi.push.bo.a(this.f32258c, ",")).commit();
+                }
+            } catch (Throwable th) {
+                throw th;
+            }
+        }
+    }
+
+    public void a(String str) {
+        synchronized (this.f1024a) {
+            try {
+                if (!this.f1024a.contains(str)) {
+                    this.f1024a.add(str);
+                    this.f1023a.getSharedPreferences("mipush_app_info", 0).edit().putString("unregistered_pkg_names", com.xiaomi.push.bo.a(this.f1024a, ",")).commit();
+                }
+            } catch (Throwable th) {
+                throw th;
+            }
+        }
+    }
+}

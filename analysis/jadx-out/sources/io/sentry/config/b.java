@@ -1,0 +1,40 @@
+package io.sentry.config;
+
+import java.util.ArrayList;
+import java.util.Iterator;
+import java.util.Map;
+import java.util.concurrent.ConcurrentHashMap;
+
+/* JADX INFO: compiled from: r8-map-id-035cb487916edeaaee7339433aa138750c0722929ddf6d289535f1966af777f9 */
+/* JADX INFO: loaded from: classes2.dex */
+public final class b implements d {
+
+    /* JADX INFO: renamed from: a, reason: collision with root package name */
+    public final ArrayList f38695a;
+
+    public b(ArrayList arrayList) {
+        this.f38695a = arrayList;
+    }
+
+    @Override // io.sentry.config.d
+    public final Map c() {
+        ConcurrentHashMap concurrentHashMap = new ConcurrentHashMap();
+        Iterator it = this.f38695a.iterator();
+        while (it.hasNext()) {
+            concurrentHashMap.putAll(((d) it.next()).c());
+        }
+        return concurrentHashMap;
+    }
+
+    @Override // io.sentry.config.d
+    public final String getProperty(String str) {
+        Iterator it = this.f38695a.iterator();
+        while (it.hasNext()) {
+            String property = ((d) it.next()).getProperty(str);
+            if (property != null) {
+                return property;
+            }
+        }
+        return null;
+    }
+}

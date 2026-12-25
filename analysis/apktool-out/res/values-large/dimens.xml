@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <dimen name="jh">440.0dp</dimen>
+    <dimen name="ga">60.000004%</dimen>
+    <dimen name="x">90.0%</dimen>
+    <dimen name="jc">60.000004%</dimen>
+    <dimen name="de">90.0%</dimen>
+    <dimen name="n6">55.000008%</dimen>
+    <dimen name="iq">79.99999%</dimen>
+    <dimen name="hg">18.0dp</dimen>
+    <dimen name="jw">42.0dp</dimen>
+    <dimen name="tw">18.0dp</dimen>
+    <dimen name="ua">24.0dp</dimen>
+    <dimen name="eu">-2.399994dp</dimen>
+    <dimen name="ev">-8.399994dp</dimen>
+    <dimen name="ju">6.0dp</dimen>
+    <dimen name="fk">14.399994dp</dimen>
+    <dimen name="f1">18.0dp</dimen>
+    <dimen name="t8">1.1999817dp</dimen>
+    <dimen name="qr">336.0dp</dimen>
+</resources>

@@ -1,0 +1,7 @@
+package io.sentry;
+
+/* JADX INFO: compiled from: r8-map-id-035cb487916edeaaee7339433aa138750c0722929ddf6d289535f1966af777f9 */
+/* JADX INFO: loaded from: classes2.dex */
+public interface A0 {
+    void serialize(Y0 y6, S s10);
+}

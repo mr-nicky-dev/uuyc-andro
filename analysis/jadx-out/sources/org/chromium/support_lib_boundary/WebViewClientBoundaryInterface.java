@@ -1,0 +1,20 @@
+package org.chromium.support_lib_boundary;
+
+import android.webkit.WebResourceRequest;
+import android.webkit.WebResourceResponse;
+import android.webkit.WebView;
+import java.lang.reflect.InvocationHandler;
+
+/* JADX INFO: compiled from: r8-map-id-035cb487916edeaaee7339433aa138750c0722929ddf6d289535f1966af777f9 */
+/* JADX INFO: loaded from: classes2.dex */
+public interface WebViewClientBoundaryInterface extends FeatureFlagHolderBoundaryInterface {
+    void onPageCommitVisible(WebView webView, String str);
+
+    void onReceivedError(WebView webView, WebResourceRequest webResourceRequest, InvocationHandler invocationHandler);
+
+    void onReceivedHttpError(WebView webView, WebResourceRequest webResourceRequest, WebResourceResponse webResourceResponse);
+
+    void onSafeBrowsingHit(WebView webView, WebResourceRequest webResourceRequest, int i10, InvocationHandler invocationHandler);
+
+    boolean shouldOverrideUrlLoading(WebView webView, WebResourceRequest webResourceRequest);
+}

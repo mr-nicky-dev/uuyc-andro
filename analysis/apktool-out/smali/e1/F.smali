@@ -1,0 +1,100 @@
+.class public abstract Le1/F;
+.super Ljava/lang/Object;
+.source "r8-map-id-035cb487916edeaaee7339433aa138750c0722929ddf6d289535f1966af777f9"
+
+
+# static fields
+.field public static final synthetic a:I
+
+
+# direct methods
+.method static constructor <clinit>()V
+    .locals 1
+
+    .line 1
+    sget v0, LZ0/r;->h:I
+
+    .line 2
+    .line 3
+    return-void
+.end method
+
+.method public static final a(Ljava/lang/String;)Ljava/util/List;
+    .locals 2
+
+    .line 1
+    new-instance v0, LA0/w;
+
+    .line 2
+    .line 3
+    const/16 v1, 0x8
+
+    .line 4
+    .line 5
+    invoke-direct {v0, v1}, LA0/w;-><init>(I)V
+
+    .line 6
+    .line 7
+    .line 8
+    iget-object v1, v0, LA0/w;->b:Ljava/lang/Object;
+
+    .line 9
+    .line 10
+    check-cast v1, Ljava/util/ArrayList;
+
+    .line 11
+    .line 12
+    if-nez v1, :cond_0
+
+    .line 13
+    .line 14
+    new-instance v1, Ljava/util/ArrayList;
+
+    .line 15
+    .line 16
+    invoke-direct {v1}, Ljava/util/ArrayList;-><init>()V
+
+    .line 17
+    .line 18
+    .line 19
+    iput-object v1, v0, LA0/w;->b:Ljava/lang/Object;
+
+    .line 20
+    .line 21
+    goto :goto_0
+
+    .line 22
+    :cond_0
+    invoke-virtual {v1}, Ljava/util/ArrayList;->clear()V
+
+    .line 23
+    .line 24
+    .line 25
+    :goto_0
+    invoke-virtual {v0, p0, v1}, LA0/w;->h(Ljava/lang/String;Ljava/util/ArrayList;)V
+
+    .line 26
+    .line 27
+    .line 28
+    iget-object p0, v0, LA0/w;->b:Ljava/lang/Object;
+
+    .line 29
+    .line 30
+    check-cast p0, Ljava/util/ArrayList;
+
+    .line 31
+    .line 32
+    if-eqz p0, :cond_1
+
+    .line 33
+    .line 34
+    return-object p0
+
+    .line 35
+    :cond_1
+    sget-object p0, Lze/s;->a:Lze/s;
+
+    .line 36
+    .line 37
+    return-object p0
+.end method

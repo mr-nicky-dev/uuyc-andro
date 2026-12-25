@@ -1,0 +1,279 @@
+.class public final La3/w;
+.super Ljava/lang/Object;
+.source "r8-map-id-035cb487916edeaaee7339433aa138750c0722929ddf6d289535f1966af777f9"
+
+# interfaces
+.implements Ljava/lang/Comparable;
+
+
+# instance fields
+.field public final a:La3/y;
+
+.field public final b:Landroid/os/Bundle;
+
+.field public final c:Z
+
+.field public final d:I
+
+.field public final e:Z
+
+.field public final f:I
+
+
+# direct methods
+.method public constructor <init>(La3/y;Landroid/os/Bundle;ZIZI)V
+    .locals 0
+
+    .line 1
+    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
+
+    .line 2
+    .line 3
+    .line 4
+    iput-object p1, p0, La3/w;->a:La3/y;
+
+    .line 5
+    .line 6
+    iput-object p2, p0, La3/w;->b:Landroid/os/Bundle;
+
+    .line 7
+    .line 8
+    iput-boolean p3, p0, La3/w;->c:Z
+
+    .line 9
+    .line 10
+    iput p4, p0, La3/w;->d:I
+
+    .line 11
+    .line 12
+    iput-boolean p5, p0, La3/w;->e:Z
+
+    .line 13
+    .line 14
+    iput p6, p0, La3/w;->f:I
+
+    .line 15
+    .line 16
+    return-void
+.end method
+
+
+# virtual methods
+.method public final a(La3/w;)I
+    .locals 6
+
+    .line 1
+    const-string v0, "other"
+
+    .line 2
+    .line 3
+    invoke-static {p1, v0}, LOe/k;->e(Ljava/lang/Object;Ljava/lang/String;)V
+
+    .line 4
+    .line 5
+    .line 6
+    iget-boolean v0, p1, La3/w;->e:Z
+
+    .line 7
+    .line 8
+    iget-boolean v1, p1, La3/w;->c:Z
+
+    .line 9
+    .line 10
+    iget-object v2, p1, La3/w;->b:Landroid/os/Bundle;
+
+    .line 11
+    .line 12
+    const/4 v3, 0x1
+
+    .line 13
+    iget-boolean v4, p0, La3/w;->c:Z
+
+    .line 14
+    .line 15
+    if-eqz v4, :cond_0
+
+    .line 16
+    .line 17
+    if-nez v1, :cond_0
+
+    .line 18
+    .line 19
+    return v3
+
+    .line 20
+    :cond_0
+    const/4 v5, -0x1
+
+    .line 21
+    if-nez v4, :cond_1
+
+    .line 22
+    .line 23
+    if-eqz v1, :cond_1
+
+    .line 24
+    .line 25
+    return v5
+
+    .line 26
+    :cond_1
+    iget v1, p0, La3/w;->d:I
+
+    .line 27
+    .line 28
+    iget v4, p1, La3/w;->d:I
+
+    .line 29
+    .line 30
+    sub-int/2addr v1, v4
+
+    .line 31
+    if-lez v1, :cond_2
+
+    .line 32
+    .line 33
+    return v3
+
+    .line 34
+    :cond_2
+    if-gez v1, :cond_3
+
+    .line 35
+    .line 36
+    return v5
+
+    .line 37
+    :cond_3
+    iget-object v1, p0, La3/w;->b:Landroid/os/Bundle;
+
+    .line 38
+    .line 39
+    if-eqz v1, :cond_4
+
+    .line 40
+    .line 41
+    if-nez v2, :cond_4
+
+    .line 42
+    .line 43
+    return v3
+
+    .line 44
+    :cond_4
+    if-nez v1, :cond_5
+
+    .line 45
+    .line 46
+    if-eqz v2, :cond_5
+
+    .line 47
+    .line 48
+    return v5
+
+    .line 49
+    :cond_5
+    if-eqz v1, :cond_7
+
+    .line 50
+    .line 51
+    invoke-virtual {v1}, Landroid/os/BaseBundle;->size()I
+
+    .line 52
+    .line 53
+    .line 54
+    move-result v1
+
+    .line 55
+    invoke-static {v2}, LOe/k;->b(Ljava/lang/Object;)V
+
+    .line 56
+    .line 57
+    .line 58
+    invoke-virtual {v2}, Landroid/os/BaseBundle;->size()I
+
+    .line 59
+    .line 60
+    .line 61
+    move-result v2
+
+    .line 62
+    sub-int/2addr v1, v2
+
+    .line 63
+    if-lez v1, :cond_6
+
+    .line 64
+    .line 65
+    return v3
+
+    .line 66
+    :cond_6
+    if-gez v1, :cond_7
+
+    .line 67
+    .line 68
+    return v5
+
+    .line 69
+    :cond_7
+    iget-boolean v1, p0, La3/w;->e:Z
+
+    .line 70
+    .line 71
+    if-eqz v1, :cond_8
+
+    .line 72
+    .line 73
+    if-nez v0, :cond_8
+
+    .line 74
+    .line 75
+    return v3
+
+    .line 76
+    :cond_8
+    if-nez v1, :cond_9
+
+    .line 77
+    .line 78
+    if-eqz v0, :cond_9
+
+    .line 79
+    .line 80
+    return v5
+
+    .line 81
+    :cond_9
+    iget v0, p0, La3/w;->f:I
+
+    .line 82
+    .line 83
+    iget p1, p1, La3/w;->f:I
+
+    .line 84
+    .line 85
+    sub-int/2addr v0, p1
+
+    .line 86
+    return v0
+.end method
+
+.method public final bridge synthetic compareTo(Ljava/lang/Object;)I
+    .locals 0
+
+    .line 1
+    check-cast p1, La3/w;
+
+    .line 2
+    .line 3
+    invoke-virtual {p0, p1}, La3/w;->a(La3/w;)I
+
+    .line 4
+    .line 5
+    .line 6
+    move-result p1
+
+    .line 7
+    return p1
+.end method

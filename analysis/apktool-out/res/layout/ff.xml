@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<FrameLayout android:layout_width="wrap_content" android:layout_height="wrap_content"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <RelativeLayout android:layout_gravity="center" android:layout_width="wrap_content" android:layout_height="wrap_content">
+        <ImageView android:background="@drawable/se" android:layout_width="0.0dp" android:layout_height="0.0dp" android:layout_alignLeft="@id/netease_permissionkit_sdk__toast_content" android:layout_alignTop="@id/netease_permissionkit_sdk__toast_content" android:layout_alignRight="@id/netease_permissionkit_sdk__toast_content" android:layout_alignBottom="@id/netease_permissionkit_sdk__toast_content" android:layout_alignStart="@id/netease_permissionkit_sdk__toast_content" android:layout_alignEnd="@id/netease_permissionkit_sdk__toast_content" />
+        <TextView android:textSize="15.0dp" android:textColor="#ffffff" android:gravity="center" android:layout_gravity="center" android:id="@id/netease_permissionkit_sdk__toast_content" android:paddingLeft="20.0dp" android:paddingTop="13.5dp" android:paddingRight="20.0dp" android:paddingBottom="13.5dp" android:layout_width="wrap_content" android:layout_height="wrap_content" android:maxWidth="250.0dp" android:lineSpacingExtra="3.0dp" android:paddingStart="20.0dp" android:paddingEnd="20.0dp" />
+    </RelativeLayout>
+</FrameLayout>

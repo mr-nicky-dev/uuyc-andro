@@ -1,0 +1,50 @@
+package com.netease.pushservice;
+
+import android.content.Context;
+import android.util.Log;
+import com.netease.push.utils.NotifyMessage;
+import com.netease.pushclient.PushClientReceiver;
+import com.netease.pushclient.PushManager;
+import java.util.Random;
+
+/* JADX INFO: compiled from: r8-map-id-035cb487916edeaaee7339433aa138750c0722929ddf6d289535f1966af777f9 */
+/* JADX INFO: loaded from: classes.dex */
+public class NgDefaultPushClientReceiver extends PushClientReceiver {
+    public static final String TAG = "NGPush_NgDefaultPushClientReceiver";
+    private static final Random random = new Random(System.currentTimeMillis());
+
+    @Override // com.netease.pushclient.PushClientReceiver
+    public void onChannelNotiClickMessage(Context context, NotifyMessage notifyMessage) {
+        String str = TAG;
+        Log.d(str, "onChannelNotiClickMessage");
+        Log.d(str, "notifyMessage:" + notifyMessage);
+    }
+
+    @Override // com.netease.pushclient.PushClientReceiver
+    public void onGetNewDevId(Context context, String str) {
+        String str2 = TAG;
+        Log.d(str2, "onGetNewDevId");
+        Log.d(str2, "regid:" + str);
+        if (str.contains("oppo")) {
+            PushManager.createPushChannel("oppo_group_id", "oppo_group_name", "oppo_channel_id", "oppo_channel_name", true, true, true, null);
+        }
+    }
+
+    @Override // com.netease.pushclient.PushClientReceiver
+    public void onGetNewToken(Context context, String str) {
+        String str2 = TAG;
+        Log.d(str2, "onGetNewToken");
+        Log.d(str2, "token:" + str);
+    }
+
+    @Override // com.netease.pushclient.PushClientReceiver
+    public void onReceiveNotifyMessage(Context context, NotifyMessage notifyMessage) {
+        String str = TAG;
+        Log.i(str, "onReceiveNotifyMessage");
+        Log.d(str, "notifyMessage=" + notifyMessage.toString());
+        Log.d(str, "isBackground:" + isBackground(context));
+        Log.d(str, "notifyMessage passJsonString:" + notifyMessage.getPassJsonString());
+        setForceShowMsgOnFront(PushManager.isForceShowMsgOnFront());
+        super.onReceiveNotifyMessage(context, notifyMessage);
+    }
+}

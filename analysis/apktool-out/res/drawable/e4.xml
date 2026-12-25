@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector android:height="@dimen/un" android:width="@dimen/un" android:viewportWidth="@integer/ak" android:viewportHeight="@integer/ak"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <group android:name="@string/mtrl_switch_thumb_group_name" android:pivotX="@integer/ad" android:pivotY="@integer/ad">
+        <path android:name="@string/mtrl_switch_thumb_path_name" android:fillColor="#ffffffff" android:pathData="@string/mtrl_switch_thumb_path_unchecked" />
+    </group>
+</vector>

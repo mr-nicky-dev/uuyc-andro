@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <dimen name="kw">0.16</dimen>
+    <dimen name="e">0.2</dimen>
+    <dimen name="o6">0.4</dimen>
+    <dimen name="gi">0.12</dimen>
+    <dimen name="f7">0.24</dimen>
+    <dimen name="mg">0.4</dimen>
+    <dimen name="k4">0.4</dimen>
+    <dimen name="tj">0.24</dimen>
+    <dimen name="sk">0.12</dimen>
+    <dimen name="m5">0.2</dimen>
+    <dimen name="u3">0.2</dimen>
+    <dimen name="a9">0.12</dimen>
+</resources>

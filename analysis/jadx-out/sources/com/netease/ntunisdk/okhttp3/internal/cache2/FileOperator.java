@@ -1,0 +1,40 @@
+package com.netease.ntunisdk.okhttp3.internal.cache2;
+
+import com.netease.ntunisdk.okio.Buffer;
+import java.io.IOException;
+import java.nio.channels.FileChannel;
+
+/* JADX INFO: loaded from: classes.dex */
+final class FileOperator {
+    private final FileChannel fileChannel;
+
+    public FileOperator(FileChannel fileChannel) {
+        this.fileChannel = fileChannel;
+    }
+
+    public void read(long j, Buffer buffer, long j10) throws IOException {
+        if (j10 < 0) {
+            throw new IndexOutOfBoundsException();
+        }
+        long j11 = j;
+        long j12 = j10;
+        while (j12 > 0) {
+            long jTransferTo = this.fileChannel.transferTo(j11, j12, buffer);
+            j11 += jTransferTo;
+            j12 -= jTransferTo;
+        }
+    }
+
+    public void write(long j, Buffer buffer, long j10) throws IOException {
+        if (j10 < 0 || j10 > buffer.size()) {
+            throw new IndexOutOfBoundsException();
+        }
+        long j11 = j;
+        long j12 = j10;
+        while (j12 > 0) {
+            long jTransferFrom = this.fileChannel.transferFrom(buffer, j11, j12);
+            j11 += jTransferFrom;
+            j12 -= jTransferFrom;
+        }
+    }
+}

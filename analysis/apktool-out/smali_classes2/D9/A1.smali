@@ -1,0 +1,187 @@
+.class public final synthetic LD9/A1;
+.super Ljava/lang/Object;
+.source "r8-map-id-035cb487916edeaaee7339433aa138750c0722929ddf6d289535f1966af777f9"
+
+# interfaces
+.implements LNe/d;
+
+
+# instance fields
+.field public final synthetic a:I
+
+.field public final synthetic b:Lcom/remote/app/ui/fragment/screen/toolbar/RemoteDisplaySettingsFragment;
+
+.field public final synthetic c:I
+
+
+# direct methods
+.method public synthetic constructor <init>(Lcom/remote/app/ui/fragment/screen/toolbar/RemoteDisplaySettingsFragment;II)V
+    .locals 0
+
+    .line 1
+    iput p3, p0, LD9/A1;->a:I
+
+    .line 2
+    .line 3
+    iput-object p1, p0, LD9/A1;->b:Lcom/remote/app/ui/fragment/screen/toolbar/RemoteDisplaySettingsFragment;
+
+    .line 4
+    .line 5
+    iput p2, p0, LD9/A1;->c:I
+
+    .line 6
+    .line 7
+    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
+
+    .line 8
+    .line 9
+    .line 10
+    return-void
+.end method
+
+
+# virtual methods
+.method public final e(Ljava/lang/Object;)Ljava/lang/Object;
+    .locals 5
+
+    .line 1
+    iget v0, p0, LD9/A1;->a:I
+
+    .line 2
+    .line 3
+    iget v1, p0, LD9/A1;->c:I
+
+    .line 4
+    .line 5
+    iget-object v2, p0, LD9/A1;->b:Lcom/remote/app/ui/fragment/screen/toolbar/RemoteDisplaySettingsFragment;
+
+    .line 6
+    .line 7
+    packed-switch v0, :pswitch_data_0
+
+    .line 8
+    .line 9
+    .line 10
+    check-cast p1, Lcom/remote/proto/EnterSuperScreenResp;
+
+    .line 11
+    .line 12
+    sget-object v0, Lcom/remote/app/ui/fragment/screen/toolbar/RemoteDisplaySettingsFragment;->n:[LVe/e;
+
+    .line 13
+    .line 14
+    const-string v0, "resp"
+
+    .line 15
+    .line 16
+    invoke-static {p1, v0}, LOe/k;->e(Ljava/lang/Object;Ljava/lang/String;)V
+
+    .line 17
+    .line 18
+    .line 19
+    invoke-virtual {v2}, Landroidx/fragment/app/Fragment;->getLifecycle()Landroidx/lifecycle/p;
+
+    .line 20
+    .line 21
+    .line 22
+    move-result-object v0
+
+    .line 23
+    const-string v3, "<get-lifecycle>(...)"
+
+    .line 24
+    .line 25
+    invoke-static {v0, v3}, LOe/k;->d(Ljava/lang/Object;Ljava/lang/String;)V
+
+    .line 26
+    .line 27
+    .line 28
+    new-instance v3, LD9/P;
+
+    .line 29
+    .line 30
+    const/4 v4, 0x0
+
+    .line 31
+    invoke-direct {v3, p1, v2, v1, v4}, LD9/P;-><init>(Lcom/remote/proto/EnterSuperScreenResp;Lcom/remote/app/ui/fragment/screen/toolbar/RemoteDisplaySettingsFragment;ILCe/d;)V
+
+    .line 32
+    .line 33
+    .line 34
+    invoke-static {v0, v3}, Lm5/b;->v(Landroidx/lifecycle/p;LNe/f;)V
+
+    .line 35
+    .line 36
+    .line 37
+    sget-object p1, Lye/A;->a:Lye/A;
+
+    .line 38
+    .line 39
+    return-object p1
+
+    .line 40
+    :pswitch_0
+    check-cast p1, Lub/v;
+
+    .line 41
+    .line 42
+    sget-object v0, Lcom/remote/app/ui/fragment/screen/toolbar/RemoteDisplaySettingsFragment;->n:[LVe/e;
+
+    .line 43
+    .line 44
+    const-string v0, "<unused var>"
+
+    .line 45
+    .line 46
+    invoke-static {p1, v0}, LOe/k;->e(Ljava/lang/Object;Ljava/lang/String;)V
+
+    .line 47
+    .line 48
+    .line 49
+    invoke-virtual {v2}, Lcom/remote/app/ui/fragment/screen/toolbar/RemoteDisplaySettingsFragment;->A()LX9/Z;
+
+    .line 50
+    .line 51
+    .line 52
+    move-result-object p1
+
+    .line 53
+    sget-object v0, Lub/F;->b:Lub/F;
+
+    .line 54
+    .line 55
+    invoke-virtual {p1, v0}, LX9/Z;->z(Lub/F;)Ljava/util/ArrayList;
+
+    .line 56
+    .line 57
+    .line 58
+    move-result-object p1
+
+    .line 59
+    invoke-static {v1, p1}, LF/h;->k(ILjava/util/ArrayList;)Z
+
+    .line 60
+    .line 61
+    .line 62
+    move-result p1
+
+    .line 63
+    invoke-static {p1}, Ljava/lang/Boolean;->valueOf(Z)Ljava/lang/Boolean;
+
+    .line 64
+    .line 65
+    .line 66
+    move-result-object p1
+
+    .line 67
+    return-object p1
+
+    .line 68
+    nop
+
+    .line 69
+    :pswitch_data_0
+    .packed-switch 0x0
+        :pswitch_0
+    .end packed-switch
+.end method

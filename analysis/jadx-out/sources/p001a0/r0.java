@@ -1,0 +1,10 @@
+package p001a0;
+
+/* JADX INFO: compiled from: r8-map-id-035cb487916edeaaee7339433aa138750c0722929ddf6d289535f1966af777f9 */
+/* JADX INFO: loaded from: classes.dex */
+public interface r0 extends o0 {
+    @Override // p001a0.o0
+    default boolean b() {
+        return false;
+    }
+}

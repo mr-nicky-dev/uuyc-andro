@@ -1,7 +1,4 @@
 # Tool binaries (besar)
 analysis/tools/
-# Hasil ekstrak dan decompile besar
-analysis/extract/
-analysis/jadx-out/
 # Binary APK target (proprietary)
 analysis/*.apk

@@ -1,0 +1,52 @@
+.class public Lcom/xiaomi/push/ab;
+.super Ljava/lang/Object;
+.source "r8-map-id-035cb487916edeaaee7339433aa138750c0722929ddf6d289535f1966af777f9"
+
+
+# direct methods
+.method public static a(Ljava/util/Collection;)Z
+    .locals 0
+    .annotation system Ldalvik/annotation/Signature;
+        value = {
+            "<T:",
+            "Ljava/lang/Object;",
+            ">(",
+            "Ljava/util/Collection<",
+            "TT;>;)Z"
+        }
+    .end annotation
+
+    .line 1
+    if-eqz p0, :cond_1
+
+    .line 2
+    .line 3
+    invoke-interface {p0}, Ljava/util/Collection;->isEmpty()Z
+
+    .line 4
+    .line 5
+    .line 6
+    move-result p0
+
+    .line 7
+    if-eqz p0, :cond_0
+
+    .line 8
+    .line 9
+    goto :goto_0
+
+    .line 10
+    :cond_0
+    const/4 p0, 0x0
+
+    .line 11
+    return p0
+
+    .line 12
+    :cond_1
+    :goto_0
+    const/4 p0, 0x1
+
+    .line 13
+    return p0
+.end method
