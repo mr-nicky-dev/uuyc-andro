@@ -1,27 +1,29 @@
-# Laporan Analisis Statis — uuyc_4.52.0.apk
+# Laporan Analisis Statis — UU Remote (uuyc_4.53.0.apk)
 
 Analisis statis saja. Aplikasi tidak dijalankan dan tidak dipasang di perangkat.
+
+> Catatan versi: laporan ini awalnya dibuat dari baseline analisis 4.52.0; diperbarui 2026-12-25 untuk APK **4.53.0** yang ada di workspace. Artefak extract/jadx/apktool lama berasal dari baseline 4.52.0; lihat `analysis/DIFF-4.52-4.53.md` untuk delta nyata.
 
 ## 1. Identitas
 
 | Item | Nilai |
 |---|---|
-| File | `uuyc_4.52.0.apk` (salinan di `analysis/`) |
-| Ukuran | 29.044.359 byte, 2308 entri ZIP |
-| SHA-256 | `bb30dc9281423c2900f4abc9d476a015f89a39c1b1f94603b8cd5275d2fe7eb9` |
+| File | `uuyc_4.53.0.apk` (`analysis/uuyc_4.53.0.apk`, identik dengan `/home/kali/Downloads/uuyc_4.53.0.apk`) |
+| Ukuran | 29.142.773 byte, 2309 entri ZIP |
+| SHA-256 | `f145a8ff36d3b09dee0771801d4fba851df20ebfc0cf8f1bbc7c3a447de3d0d1` |
 | Package | `com.netease.uuremote` |
 | Nama aplikasi | UU远程 (UU Remote, remote desktop NetEase) |
-| Versi | 4.52.0 (versionCode 452000) |
+| Versi | 4.53.0 (versionCode 453000) |
 | SDK | minSdk 26, targetSdk 35, compileSdk 37 |
 | Application | `com.remote.app.BlinkApplication` |
 | Launcher | `com.remote.app.ui.activity.LaunchActivity` |
 | ABI native | hanya `arm64-v8a` (20 `.so`, total ~30 MB) |
-| DEX | `classes.dex` (9,4 MB) + `classes2.dex` (9,1 MB), 17.868 kelas |
+| DEX | `classes.dex` (9.479.832 B) + `classes2.dex` (9.165.880 B) |
 
 ## 2. Tanda tangan
 
-- Skema: v1 (META-INF/BLINK.SF + BLINK.RSA) + v2 + v3. Digest v2/v3 cocok dengan isi APK. Ketiga skema memakai signer yang sama.
-- Sertifikat (self-signed): `CN=LiZiQi, OU=netease, O=netease, L=China, ST=GZ`, serial `1282E221`.
+- Skema (4.53.0, `apksigner verify --verbose`): v2 + v3 **true**; v1 (JAR) **false**; v3.1/v4 false. (Baseline 4.52.0 tercatat v1+v2+v3.)
+- Sertifikat (self-signed, sama dengan 4.52.0): `CN=LiZiQi, OU=netease, O=netease, L=China, ST=GZ`.
 - SHA-256 sertifikat: `bd6a3a04791d5ca2e08fb9d7bd82265893d25aa1cb0b6a205b5a2bb154874924`.
 - Berlaku: 2022-07-13 s/d 2047-07-07. RSA, SHA-256. Tidak ada rotasi kunci.
 
@@ -83,9 +85,10 @@ Rahasia tertanam (bukan kunci pembayaran):
 - Kode di-obfuscate R8/ProGuard (nama package seperti `p111ha`, `Xb`, `K8`; jadx gagal 307 kelas).
 - Packer/dex loader "jdog" (gaya NetEase): `lib/libarm64-v8a/lib39285EFA.so` (hook ART: `A64HookFunction`, `OriDvm*`, `MakeInMemoryDexElements`, `libjdog.so`, `ll.dex`) + `assets/39285EFA.dex` 72 KB. Stub: `com.bun.miitmdid.core.JLibrary.SeriailizationString = "stub_liu_0_dex_so:39285EFA@com/jdog;..."`.
 - `assets/39285EFA.dex` sudah didekripsi. Enkripsinya hanya XOR byte berulang dengan kunci 4 byte `AB 12 34 CD` (0xCD3412AB little-endian). Hasil: DEX valid (`dex\n035`), checksum Adler32 dan SHA-1 cocok, 71.500 byte, 100 class, 469 method. Isinya SDK OAID `com.bun.miitmdid` (MSA, Oppo/Heytap, Asus, Sumsung, Huawei, Meizu, Vivo, Xiaomi), bukan kode utama aplikasi.
-- Kunci dikonfirmasi dari native: fungsi `XorArray` (`_Z8XorArrayPvjj`, alamat `0xf0d8`) di `lib39285EFA.so` memakai kunci `AB 12 34 CD` dan dipanggil oleh `__UpdateDex__` (`_Z13__UpdateDex__i`). `__UpdateDex__` membaca `<data>/xdata/39285EFA.dex` lalu XOR file itu dengan kunci tersebut. Lihat `analysis/decompile-XorArray.json` dan `analysis/decompile-__UpdateDex__.json`.
+- Kunci dikonfirmasi dari native: fungsi `XorArray` (`_Z8XorArrayPvjj`) di `lib39285EFA.so` memakai kunci `AB 12 34 CD` dan dipanggil oleh `__UpdateDex__` (`_Z13__UpdateDex__i`). `__UpdateDex__` membaca `<data>/xdata/39285EFA.dex` lalu XOR file itu dengan kunci tersebut. Lihat `analysis/decompile-XorArray.json` dan `analysis/decompile-__UpdateDex__.json`.
 - Pemeriksaan semua file APK (asset, res, lib, dex): hanya `assets/39285EFA.dex` yang terenkripsi. Tidak ada file terenkripsi lain.
-- Alur packer (dari decompile Ghidra): `JNI_OnLoad` mendaftarkan `com/jdog/JLibrary.a()` native ke `__Start_Load_jar__`; `JLibrary.InitEntry` dipanggil dari SDK OAID (`p068e9.C1808u1`); `JLibrary.o0oo0o0` menyalin asset ke `<data>/.../xdata/39285EFA.dex`; `__LoadDexHigh` memuat file itu lewat `makeInMemoryDexElements`. Native juga berisi `RootDetect` (`/data/local/bin/su` dll.) dan `XposedApp` (`de.robv.android.xposed.XposedBridge`).
+- Alur packer (dari decompile Ghidra): `JNI_OnLoad` mendaftarkan `com/jdog/JLibrary.a()` native ke `__Start_Load_jar__`; `_Init_` memanggil `__Init_Environment__` + `__Reflect_Invoke_Java_Init__` (refleksi Java `JLibrary.o0oo0o0(Context,String)`) + `__UpdateDex__`. `__LoadDexHigh` (0x10ced0) memakai `CallMakeInMemoryDexElements` (API>=26/"O") atau `__LoadJar`+`__GetElementArray`, lalu menyisipkan elemen DEX baru di depan `dexElements` classLoader via `__SetElementsToLoader` (0x10c98c). `__LoadDexLow` (0x10cecc) adalah stub kosong. Native juga berisi string/simbol `RootDetect` (`/data/local/bin/su` dll.) dan `XposedApp` (`de.robv.android.xposed.XposedBridge`) (indikator statis, bukan bukti eksekusi).
+- **Status 4.53.0:** `assets/39285EFA.dex` dan `lib39285EFA.so` byte-identik dengan baseline 4.52.0; dekripsi menghasilkan DEX identik. Lihat `analysis/DIFF-4.52-4.53.md` dan `analysis/JDOG-DEEP.md`.
 - Native pendukung: `libNgModules.so` (modul NetEase), `libnrdsign.so` (sign), `libCtaApiLib.so` (China Telecom), `libsqlcipher.so`, `libmmkv.so`, `libntunisdk.so`, `libmarsxlog.so`, `libsentry*.so`.
 
 ## 8. Catatan keamanan

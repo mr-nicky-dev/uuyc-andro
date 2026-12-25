@@ -100,3 +100,19 @@ source /home/kali/uuyc-andro/analysis/tools/env.sh
 # ulang decompile fungsi yang null/terpotong via REA MCP atau Ghidra headless
 # target: _Z13__GetElementArrayP7_JNIEnvP8_jobject, _Z17__SetElementsToLoaderP7_JNIEnvP8_jobjectS2_, __LoadDexHigh, FUN_0010c698
 ```
+
+## Pembaruan dekompilasi (lanjutan, REA/Ghidra 2026-12-25)
+
+Dari sesi REA Ghidra (`open_binary` + `analyze_function`, SHA-256 `440167ed…`):
+
+| Fungsi | Alamat | Signature (Ghidra) | Peran (observasi pseudocode) |
+|---|---:|---|---|
+| `__GetElementArray` | `0x10cbc8` | `undefined __GetElementArray(_JNIEnv*, _jobject*)` | Refleksi `BaseDexClassLoader.pathList` (`DexPathList`) lalu ambil field `dexElements` (`[Ldalvik/system/DexPathList$Element;`) dari objek loader yang diberikan. |
+| `__SetElementsToLoader` | `0x10c98c` | `undefined __SetElementsToLoader(_JNIEnv*, _jobject*, _jobject*)` | Tulis kembali field `DexPathList.dexElements` pada `Globals::classLoader_` dengan array elemen baru (JNI `SetObjectField`). |
+| `__LoadDexLow` | `0x10cecc` | `undefined __LoadDexLow(_JNIEnv*)` | Stub kosong (`return;`). |
+| `__LoadDexHigh` | `0x10ced0` | `undefined __LoadDexHigh(_JNIEnv*)` | Cabang API>=26 atau release mengandung "O": ambil `pathList`, buat elemen via `CallMakeInMemoryDexElements(env, pathList, absoluteEncryptJar, "makeInMemoryDexElements")`. Cabang lain: `__LoadJar` + `__GetElementArray`. Lalu gabungkan elemen baru + elemen lama classLoader ke array baru `DexPathList$Element` dan pasang via `__SetElementsToLoader`. Jika gagal set `_OuterIsOk=false`. |
+| `FUN_0010c698` | `0x10c698` | `undefined FUN_0010c698()` | Jika release bukan "art" dan `apiLevel_ < 0x15` panggil `FUN_0010c57c()` (jalur Dalvik/legacy); selain itu no-op. |
+
+Catatan: nama mangled yang cocok: `__GetElementArray` = `_Z17__GetElementArrayP7_JNIEnvP8_jobject` (alias Ghidra), `__SetElementsToLoader` = `_Z21__SetElementsToLoaderP7_JNIEnvP8_jobjectS2_`, `__LoadDexLow` = `_Z12__LoadDexLowP7_JNIEnv`.
+
+Ini mengonfirmasi model packer: dekripsi `39285EFA.dex` di disk (`__UpdateDex__`), lalu injeksi DEX ke depan `dexElements` milik `ClassLoader` aplikasi (prepend elemen baru sebelum elemen lama). Klaim "hook ART/A64HookFunction/OriDvm/MakeInMemoryDexElements" tetap indikator string/simbol dari laporan sebelumnya; pseudocode yang dibaca di sini menunjukkan jalur refleksi DexPathList + `CallMakeInMemoryDexElements`.
