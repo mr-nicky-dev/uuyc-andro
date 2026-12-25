@@ -1,0 +1,343 @@
+{
+  "package": "com.netease.uuremote",
+  "app_name": "UU远程",
+  "version_name": "4.52.0",
+  "version_code": "452000",
+  "min_sdk": "26",
+  "target_sdk": "35",
+  "compile_sdk": 35,
+  "main_activity": "com.remote.app.ui.activity.LaunchActivity",
+  "application_attrs": {
+    "android:theme": "@7F15027F",
+    "android:label": "@7F1400E0",
+    "android:icon": "@7F100000",
+    "android:name": "com.remote.app.BlinkApplication",
+    "android:allowBackup": "false",
+    "android:largeHeap": "true",
+    "android:supportsRtl": "true",
+    "android:banner": "@7F080174",
+    "android:extractNativeLibs": "true",
+    "android:fullBackupContent": "@7F180001",
+    "android:appComponentFactory": "androidx.core.app.CoreComponentFactory",
+    "android:requestLegacyExternalStorage": "true",
+    "android:gwpAsanMode": "1",
+    "android:dataExtractionRules": "@7F180002"
+  },
+  "uses_cleartext_traffic": null,
+  "network_security_config": null,
+  "debuggable": null,
+  "allow_backup": "false",
+  "extract_native_libs": "true",
+  "exported_components": [
+    {
+      "type": "activity",
+      "name": "com.remote.app.ui.activity.LaunchActivity",
+      "exported": true,
+      "permission": null,
+      "actions": [
+        "android.intent.action.MAIN"
+      ],
+      "data": []
+    },
+    {
+      "type": "activity",
+      "name": "com.remote.deeplink.ui.DeepLinkActivity",
+      "exported": true,
+      "permission": null,
+      "actions": [
+        "android.intent.action.VIEW"
+      ],
+      "data": [
+        "scheme=uuremote",
+        "host=external"
+      ]
+    },
+    {
+      "type": "activity",
+      "name": "com.remote.pay.sdk.wx.WXPayEntryActivity",
+      "exported": true,
+      "permission": null,
+      "actions": [],
+      "data": []
+    },
+    {
+      "type": "activity",
+      "name": "com.alipay.sdk.app.AlipayResultActivity",
+      "exported": true,
+      "permission": null,
+      "actions": [
+        "android.intent.action.VIEW"
+      ],
+      "data": [
+        "scheme=com.netease.uuremote.alipaysdk"
+      ]
+    },
+    {
+      "type": "activity",
+      "name": "com.remote.wechat.EntryActivity",
+      "exported": true,
+      "permission": null,
+      "actions": [],
+      "data": []
+    },
+    {
+      "type": "activity",
+      "name": "com.alipay.sdk.app.PayResultActivity",
+      "exported": true,
+      "permission": null,
+      "actions": [],
+      "data": []
+    },
+    {
+      "type": "activity",
+      "name": "com.xiaomi.mipush.sdk.NotificationClickedActivity",
+      "exported": true,
+      "permission": null,
+      "actions": [],
+      "data": []
+    },
+    {
+      "type": "activity-alias",
+      "name": "com.netease.uuremote.wxapi.WXPayEntryActivity",
+      "exported": true,
+      "permission": null,
+      "actions": [],
+      "data": []
+    },
+    {
+      "type": "activity-alias",
+      "name": "com.netease.uuremote.wxapi.WXEntryActivity",
+      "exported": true,
+      "permission": null,
+      "actions": [],
+      "data": []
+    },
+    {
+      "type": "service",
+      "name": "androidx.work.impl.background.systemjob.SystemJobService",
+      "exported": true,
+      "permission": "android.permission.BIND_JOB_SERVICE",
+      "actions": [],
+      "data": []
+    },
+    {
+      "type": "service",
+      "name": "com.meizu.cloud.pushsdk.NotificationService",
+      "exported": true,
+      "permission": null,
+      "actions": [],
+      "data": []
+    },
+    {
+      "type": "service",
+      "name": "com.netease.inner.pushclient.oppo.MessageReceiver",
+      "exported": true,
+      "permission": "com.coloros.mcs.permission.SEND_MCS_MESSAGE",
+      "actions": [
+        "com.coloros.mcs.action.RECEIVE_MCS_MESSAGE"
+      ],
+      "data": []
+    },
+    {
+      "type": "service",
+      "name": "com.netease.inner.pushclient.oppo.AppPushMessageService",
+      "exported": true,
+      "permission": "com.heytap.mcs.permission.SEND_PUSH_MESSAGE",
+      "actions": [
+        "com.heytap.mcs.action.RECEIVE_MCS_MESSAGE",
+        "com.heytap.msp.push.RECEIVE_MCS_MESSAGE"
+      ],
+      "data": []
+    },
+    {
+      "type": "service",
+      "name": "com.huawei.hms.support.api.push.service.HmsMsgService",
+      "exported": true,
+      "permission": null,
+      "actions": [
+        "com.huawei.push.msg.NOTIFY_MSG",
+        "com.huawei.push.msg.PASSBY_MSG"
+      ],
+      "data": []
+    },
+    {
+      "type": "service",
+      "name": "com.xiaomi.mipush.sdk.PushMessageHandler",
+      "exported": true,
+      "permission": "com.xiaomi.xmsf.permission.MIPUSH_RECEIVE",
+      "actions": [],
+      "data": []
+    },
+    {
+      "type": "service",
+      "name": "com.vivo.push.sdk.service.CommandClientService",
+      "exported": true,
+      "permission": "com.push.permission.UPSTAGESERVICE",
+      "actions": [],
+      "data": []
+    },
+    {
+      "type": "receiver",
+      "name": "androidx.work.impl.diagnostics.DiagnosticsReceiver",
+      "exported": true,
+      "permission": "android.permission.DUMP",
+      "actions": [
+        "androidx.work.diagnostics.REQUEST_DIAGNOSTICS"
+      ],
+      "data": []
+    },
+    {
+      "type": "receiver",
+      "name": "androidx.profileinstaller.ProfileInstallReceiver",
+      "exported": true,
+      "permission": "android.permission.DUMP",
+      "actions": [
+        "androidx.profileinstaller.action.INSTALL_PROFILE",
+        "androidx.profileinstaller.action.SKIP_FILE",
+        "androidx.profileinstaller.action.SAVE_PROFILE",
+        "androidx.profileinstaller.action.BENCHMARK_OPERATION"
+      ],
+      "data": []
+    },
+    {
+      "type": "receiver",
+      "name": "com.netease.inner.pushclient.flyme.MessageReceiver",
+      "exported": true,
+      "permission": null,
+      "actions": [
+        "com.meizu.flyme.push.intent.MESSAGE",
+        "com.meizu.flyme.push.intent.REGISTER.FEEDBACK",
+        "com.meizu.flyme.push.intent.UNREGISTER.FEEDBACK",
+        "com.meizu.c2dm.intent.REGISTRATION",
+        "com.meizu.c2dm.intent.RECEIVE"
+      ],
+      "data": []
+    },
+    {
+      "type": "receiver",
+      "name": "com.huawei.hms.support.api.push.PushMsgReceiver",
+      "exported": true,
+      "permission": "com.netease.uuremote.permission.PROCESS_PUSH_MSG",
+      "actions": [
+        "com.huawei.intent.action.PUSH_DELAY_NOTIFY",
+        "com.huawei.intent.action.PUSH"
+      ],
+      "data": []
+    },
+    {
+      "type": "receiver",
+      "name": "com.huawei.hms.support.api.push.PushReceiver",
+      "exported": true,
+      "permission": "com.netease.uuremote.permission.PROCESS_PUSH_MSG",
+      "actions": [
+        "com.huawei.android.push.intent.REGISTRATION",
+        "com.huawei.android.push.intent.RECEIVE"
+      ],
+      "data": []
+    },
+    {
+      "type": "receiver",
+      "name": "com.netease.inner.pushclient.miui.MessageReceiver",
+      "exported": true,
+      "permission": null,
+      "actions": [
+        "com.xiaomi.mipush.RECEIVE_MESSAGE",
+        "com.xiaomi.mipush.MESSAGE_ARRIVED",
+        "com.xiaomi.mipush.ERROR"
+      ],
+      "data": []
+    },
+    {
+      "type": "provider",
+      "name": "com.huawei.hms.support.api.push.PushProvider",
+      "exported": true,
+      "permission": "com.netease.uuremote.permission.PUSH_PROVIDER",
+      "actions": [],
+      "data": []
+    }
+  ],
+  "counts": {
+    "activity": 28,
+    "activity-alias": 2,
+    "service": 24,
+    "receiver": 17,
+    "provider": 9
+  },
+  "permissions": [
+    "android.permission.ACCESS_NETWORK_STATE",
+    "android.permission.ACCESS_WIFI_STATE",
+    "android.permission.CAMERA",
+    "android.permission.CHANGE_NETWORK_STATE",
+    "android.permission.CHANGE_WIFI_STATE",
+    "android.permission.FOREGROUND_SERVICE",
+    "android.permission.FOREGROUND_SERVICE_DATA_SYNC",
+    "android.permission.FOREGROUND_SERVICE_MEDIA_PROJECTION",
+    "android.permission.FOREGROUND_SERVICE_SPECIAL_USE",
+    "android.permission.INSTALL_PACKAGES",
+    "android.permission.INTERNET",
+    "android.permission.MODIFY_AUDIO_SETTINGS",
+    "android.permission.POST_NOTIFICATIONS",
+    "android.permission.READ_EXTERNAL_STORAGE",
+    "android.permission.READ_PHONE_STATE",
+    "android.permission.RECORD_AUDIO",
+    "android.permission.REQUEST_INSTALL_PACKAGES",
+    "android.permission.SYSTEM_ALERT_WINDOW",
+    "android.permission.USE_BIOMETRIC",
+    "android.permission.USE_FINGERPRINT",
+    "android.permission.VIBRATE",
+    "android.permission.WAKE_LOCK",
+    "android.permission.WRITE_EXTERNAL_STORAGE",
+    "com.asus.msa.SupplementaryDID.ACCESS",
+    "com.hihonor.push.permission.READ_PUSH_NOTIFICATION_INFO",
+    "com.meizu.c2dm.permission.RECEIVE",
+    "com.meizu.flyme.permission.PUSH",
+    "com.meizu.flyme.push.permission.RECEIVE",
+    "com.netease.uuremote.DYNAMIC_RECEIVER_NOT_EXPORTED_PERMISSION",
+    "com.netease.uuremote.permission.C2D_MESSAGE",
+    "com.netease.uuremote.permission.MIPUSH_RECEIVE",
+    "com.netease.uuremote.permission.PROCESS_PUSH_MSG",
+    "com.netease.uuremote.permission.PUSH_PROVIDER",
+    "com.netease.uuremote.permission.ngpush",
+    "com.netease.uuremote.push.permission.MESSAGE"
+  ],
+  "declared_permissions": [
+    "com.netease.uuremote.DYNAMIC_RECEIVER_NOT_EXPORTED_PERMISSION",
+    "com.netease.uuremote.permission.C2D_MESSAGE",
+    "com.netease.uuremote.permission.MIPUSH_RECEIVE",
+    "com.netease.uuremote.permission.PROCESS_PUSH_MSG",
+    "com.netease.uuremote.permission.PUSH_PROVIDER",
+    "com.netease.uuremote.permission.PUSH_WRITE_PROVIDER",
+    "com.netease.uuremote.permission.ngpush",
+    "com.netease.uuremote.push.permission.MESSAGE"
+  ],
+  "features": [
+    "android.hardware.camera.any",
+    "android.hardware.gamepad"
+  ],
+  "libraries": [
+    "androidx.window.extensions",
+    "androidx.window.sidecar",
+    "org.apache.http.legacy"
+  ],
+  "queries": [
+    "<package xmlns:android=\"http://schemas.android.com/apk/res/android\" android:name=\"com.huawei.appmarket\"/>\n    ",
+    "<package xmlns:android=\"http://schemas.android.com/apk/res/android\" android:name=\"com.hihonor.appmarket\"/>\n    ",
+    "<package xmlns:android=\"http://schemas.android.com/apk/res/android\" android:name=\"com.xiaomi.market\"/>\n    ",
+    "<package xmlns:android=\"http://schemas.android.com/apk/res/android\" android:name=\"com.oppo.market\"/>\n    ",
+    "<package xmlns:android=\"http://schemas.android.com/apk/res/android\" android:name=\"com.heytap.market\"/>\n    ",
+    "<package xmlns:android=\"http://schemas.android.com/apk/res/android\" android:name=\"com.bbk.appstore\"/>\n    ",
+    "<package xmlns:android=\"http://schemas.android.com/apk/res/android\" android:name=\"com.meizu.mstore\"/>\n    ",
+    "<intent xmlns:android=\"http://schemas.android.com/apk/res/android\">\n      <action android:name=\"android.intent.action.MAIN\"/>\n      <category android:name=\"android.intent.category.LAUNCHER\"/>\n    </intent>\n    ",
+    "<package xmlns:android=\"http://schemas.android.com/apk/res/android\" android:name=\"com.tencent.mm\"/>\n    ",
+    "<intent xmlns:android=\"http://schemas.android.com/apk/res/android\">\n      <action android:name=\"*\"/>\n      <data android:scheme=\"tbopen\"/>\n    </intent>\n    ",
+    "<package xmlns:android=\"http://schemas.android.com/apk/res/android\" android:name=\"com.eg.android.AlipayGphone\"/>\n    ",
+    "<package xmlns:android=\"http://schemas.android.com/apk/res/android\" android:name=\"com.eg.android.AlipayGphoneRC\"/>\n    ",
+    "<package xmlns:android=\"http://schemas.android.com/apk/res/android\" android:name=\"hk.alipay.wallet\"/>\n    ",
+    "<package xmlns:android=\"http://schemas.android.com/apk/res/android\" android:name=\"hk.alipay.walletRC\"/>\n    ",
+    "<package xmlns:android=\"http://schemas.android.com/apk/res/android\" android:name=\"com.huawei.android.pushagent\"/>\n    ",
+    "<intent xmlns:android=\"http://schemas.android.com/apk/res/android\">\n      <action android:name=\"com.hihonor.push.action.BIND_PUSH_SERVICE\"/>\n    </intent>\n    ",
+    "<intent xmlns:android=\"http://schemas.android.com/apk/res/android\">\n      <action android:name=\"com.huawei.hms.core.aidlservice\"/>\n    </intent>\n    ",
+    "<intent xmlns:android=\"http://schemas.android.com/apk/res/android\">\n      <action android:name=\"com.huawei.hms.core\"/>\n    </intent>\n    ",
+    "<package xmlns:android=\"http://schemas.android.com/apk/res/android\" android:name=\"com.huawei.works\"/>\n  "
+  ]
+}

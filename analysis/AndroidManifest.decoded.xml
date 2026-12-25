@@ -1,0 +1,365 @@
+<manifest xmlns:android="http://schemas.android.com/apk/res/android" android:versionCode="452000" android:versionName="4.52.0" android:compileSdkVersion="37" android:compileSdkVersionCodename="17" package="com.netease.uuremote" platformBuildVersionCode="37" platformBuildVersionName="17">
+  <uses-sdk android:minSdkVersion="26" android:targetSdkVersion="35"/>
+  <uses-permission android:name="android.permission.WRITE_EXTERNAL_STORAGE"/>
+  <uses-permission android:name="android.permission.READ_EXTERNAL_STORAGE"/>
+  <uses-permission android:name="android.permission.RECORD_AUDIO"/>
+  <queries>
+    <package android:name="com.huawei.appmarket"/>
+    <package android:name="com.hihonor.appmarket"/>
+    <package android:name="com.xiaomi.market"/>
+    <package android:name="com.oppo.market"/>
+    <package android:name="com.heytap.market"/>
+    <package android:name="com.bbk.appstore"/>
+    <package android:name="com.meizu.mstore"/>
+    <intent>
+      <action android:name="android.intent.action.MAIN"/>
+      <category android:name="android.intent.category.LAUNCHER"/>
+    </intent>
+    <package android:name="com.tencent.mm"/>
+    <intent>
+      <action android:name="*"/>
+      <data android:scheme="tbopen"/>
+    </intent>
+    <package android:name="com.eg.android.AlipayGphone"/>
+    <package android:name="com.eg.android.AlipayGphoneRC"/>
+    <package android:name="hk.alipay.wallet"/>
+    <package android:name="hk.alipay.walletRC"/>
+    <package android:name="com.huawei.android.pushagent"/>
+    <intent>
+      <action android:name="com.hihonor.push.action.BIND_PUSH_SERVICE"/>
+    </intent>
+    <intent>
+      <action android:name="com.huawei.hms.core.aidlservice"/>
+    </intent>
+    <intent>
+      <action android:name="com.huawei.hms.core"/>
+    </intent>
+    <package android:name="com.huawei.works"/>
+  </queries>
+  <uses-permission android:name="android.permission.INTERNET"/>
+  <uses-permission android:name="android.permission.VIBRATE"/>
+  <uses-permission android:name="android.permission.WAKE_LOCK"/>
+  <uses-permission android:name="android.permission.POST_NOTIFICATIONS"/>
+  <uses-feature android:name="android.hardware.gamepad" android:required="false"/>
+  <uses-permission android:name="android.permission.MODIFY_AUDIO_SETTINGS"/>
+  <uses-permission android:name="android.permission.SYSTEM_ALERT_WINDOW"/>
+  <uses-permission android:name="android.permission.FOREGROUND_SERVICE"/>
+  <uses-permission android:name="android.permission.FOREGROUND_SERVICE_MEDIA_PROJECTION"/>
+  <uses-permission android:name="android.permission.ACCESS_NETWORK_STATE"/>
+  <uses-permission android:name="android.permission.ACCESS_WIFI_STATE"/>
+  <uses-permission android:name="android.permission.FOREGROUND_SERVICE_SPECIAL_USE"/>
+  <uses-permission android:name="android.permission.FOREGROUND_SERVICE_DATA_SYNC"/>
+  <uses-permission android:name="android.permission.USE_FINGERPRINT"/>
+  <uses-permission android:name="android.permission.USE_BIOMETRIC"/>
+  <uses-permission android:name="android.permission.READ_PHONE_STATE"/>
+  <uses-feature android:name="android.hardware.camera.any" android:required="false"/>
+  <uses-permission android:name="android.permission.CAMERA"/>
+  <permission android:name="com.netease.uuremote.DYNAMIC_RECEIVER_NOT_EXPORTED_PERMISSION" android:protectionLevel="0x00000002"/>
+  <uses-permission android:name="com.netease.uuremote.DYNAMIC_RECEIVER_NOT_EXPORTED_PERMISSION"/>
+  <uses-permission android:name="com.meizu.flyme.push.permission.RECEIVE"/>
+  <permission android:name="com.netease.uuremote.push.permission.MESSAGE" android:protectionLevel="0x00000002"/>
+  <uses-permission android:name="com.netease.uuremote.push.permission.MESSAGE"/>
+  <uses-permission android:name="com.meizu.c2dm.permission.RECEIVE"/>
+  <permission android:name="com.netease.uuremote.permission.C2D_MESSAGE" android:protectionLevel="0x00000002"/>
+  <uses-permission android:name="com.netease.uuremote.permission.C2D_MESSAGE"/>
+  <uses-permission android:name="com.meizu.flyme.permission.PUSH"/>
+  <supports-screens android:anyDensity="true" android:smallScreens="true" android:normalScreens="true" android:largeScreens="true" android:resizeable="true"/>
+  <uses-permission android:name="android.permission.CHANGE_NETWORK_STATE"/>
+  <uses-permission android:name="android.permission.INSTALL_PACKAGES"/>
+  <uses-permission android:name="android.permission.REQUEST_INSTALL_PACKAGES"/>
+  <uses-permission android:name="android.permission.CHANGE_WIFI_STATE"/>
+  <uses-permission android:name="com.netease.uuremote.permission.ngpush"/>
+  <permission android:name="com.netease.uuremote.permission.ngpush" android:protectionLevel="0x00000002"/>
+  <permission android:name="com.netease.uuremote.permission.PROCESS_PUSH_MSG" android:protectionLevel="0x00000002"/>
+  <permission android:name="com.netease.uuremote.permission.PUSH_PROVIDER" android:protectionLevel="0x00000002"/>
+  <permission android:name="com.netease.uuremote.permission.PUSH_WRITE_PROVIDER" android:protectionLevel="0x00000002"/>
+  <uses-permission android:name="com.netease.uuremote.permission.PROCESS_PUSH_MSG"/>
+  <uses-permission android:name="com.netease.uuremote.permission.PUSH_PROVIDER"/>
+  <permission android:name="com.netease.uuremote.permission.MIPUSH_RECEIVE" android:protectionLevel="0x00000002"/>
+  <uses-permission android:name="com.netease.uuremote.permission.MIPUSH_RECEIVE"/>
+  <uses-permission android:name="com.hihonor.push.permission.READ_PUSH_NOTIFICATION_INFO"/>
+  <uses-permission android:name="com.asus.msa.SupplementaryDID.ACCESS"/>
+  <application android:theme="@7F15027F" android:label="@7F1400E0" android:icon="@7F100000" android:name="com.remote.app.BlinkApplication" android:allowBackup="false" android:largeHeap="true" android:supportsRtl="true" android:banner="@7F080174" android:extractNativeLibs="true" android:fullBackupContent="@7F180001" android:appComponentFactory="androidx.core.app.CoreComponentFactory" android:requestLegacyExternalStorage="true" android:gwpAsanMode="1" android:dataExtractionRules="@7F180002">
+    <activity android:name="com.remote.app.ui.activity.ComposeMainActivity" android:screenOrientation="3" android:configChanges="0x40000FB0" android:windowSoftInputMode="0x00000010"/>
+    <activity android:name="com.remote.app.ui.activity.ComposeHostActivity" android:screenOrientation="3" android:configChanges="0x40000FB0" android:windowSoftInputMode="0x00000010"/>
+    <activity android:theme="@7F150282" android:name="com.remote.app.ui.activity.AndroidControlRequestActivity" android:launchMode="2" android:screenOrientation="3" android:configChanges="0x40000FF0"/>
+    <activity android:name="com.remote.app.ui.activity.ScreenActivity" android:launchMode="2" android:configChanges="0x40000FF0" android:windowSoftInputMode="0x00000010"/>
+    <activity android:name="com.remote.app.ui.activity.ControlledStatusActivity" android:launchMode="2" android:screenOrientation="3" android:configChanges="0x00000D80"/>
+    <activity android:name="com.remote.app.ui.activity.AiChatActivity" android:launchMode="2" android:screenOrientation="3" android:configChanges="0x00000DB0" android:windowSoftInputMode="0x00000010"/>
+    <activity android:name="com.remote.app.ui.activity.TerminalActivity" android:screenOrientation="1" android:configChanges="0x00000DB0" android:windowSoftInputMode="0x00000010"/>
+    <service android:label="@7F1403DB" android:name="com.remote.provider.service.UURemoteAccessibilityService" android:permission="android.permission.BIND_ACCESSIBILITY_SERVICE" android:enabled="true" android:exported="false">
+      <intent-filter>
+        <action android:name="android.accessibilityservice.AccessibilityService"/>
+      </intent-filter>
+      <meta-data android:name="android.accessibilityservice" android:resource="@7F180000"/>
+    </service>
+    <provider android:name="androidx.core.content.FileProvider" android:exported="false" android:authorities="com.netease.uuremote.fileprovider" android:grantUriPermissions="true">
+      <meta-data android:name="android.support.FILE_PROVIDER_PATHS" android:resource="@7F180003"/>
+    </provider>
+    <activity android:theme="@7F150281" android:name="com.remote.app.ui.activity.LaunchActivity" android:exported="true" android:screenOrientation="3" android:configChanges="0x40000FB0">
+      <intent-filter>
+        <action android:name="android.intent.action.MAIN"/>
+        <category android:name="android.intent.category.LAUNCHER"/>
+        <category android:name="android.intent.category.LEANBACK_LAUNCHER"/>
+      </intent-filter>
+    </activity>
+    <service android:name="com.remote.room.service.ControlledForegroundService" android:exported="false" android:foregroundServiceType="0x00000020"/>
+    <activity android:name="com.remote.feedback.ui.activity.FeedbackActivity" android:screenOrientation="3" android:configChanges="0x00000580"/>
+    <service android:name="com.remote.device.service.wol.WolForegroundService" android:foregroundServiceType="0x40000000">
+      <property android:name="android.app.PROPERTY_SPECIAL_USE_FGS_SUBTYPE" android:value="pc_wake_on_lan"/>
+    </service>
+    <activity android:name="com.remote.scan.ui.ScanCodeActivity" android:screenOrientation="3" android:configChanges="0x00000580"/>
+    <activity android:name="com.remote.web.ui.bridge.BridgeWebActivity" android:screenOrientation="3" android:configChanges="0x40003FB4" android:windowSoftInputMode="0x00000010"/>
+    <activity android:name="com.remote.web.ui.normal.WebActivity" android:screenOrientation="3" android:configChanges="0x40003FB4" android:windowSoftInputMode="0x00000010"/>
+    <service android:name="com.remote.perf.service.WatchDogService" android:process=":watchdog"/>
+    <service android:name="com.remote.file.service.TransferForegroundService" android:exported="false" android:foregroundServiceType="0x00000001"/>
+    <activity android:theme="@7F150282" android:name="com.remote.deeplink.ui.DeepLinkActivity" android:exported="true" android:launchMode="2">
+      <intent-filter>
+        <action android:name="android.intent.action.VIEW"/>
+        <category android:name="android.intent.category.DEFAULT"/>
+        <category android:name="android.intent.category.BROWSABLE"/>
+        <data android:scheme="uuremote"/>
+        <data android:host="external"/>
+      </intent-filter>
+    </activity>
+    <meta-data android:name="io.sentry.dsn" android:value="https://3d478ca1148b47a3b116ee65aad0ec47@sentry.netease.com/191"/>
+    <meta-data android:name="io.sentry.auto-init" android:value="false"/>
+    <activity android:theme="@android:01030010" android:name="com.remote.pay.sdk.wx.WXPayEntryActivity" android:exported="true" android:taskAffinity="com.netease.uuremote" android:launchMode="2"/>
+    <activity-alias android:theme="@android:01030010" android:name="com.netease.uuremote.wxapi.WXPayEntryActivity" android:exported="true" android:taskAffinity="com.netease.uuremote" android:launchMode="2" android:targetActivity="com.remote.pay.sdk.wx.WXPayEntryActivity"/>
+    <activity android:theme="@android:01030010" android:name="com.alipay.sdk.app.AlipayResultActivity" android:exported="true" android:launchMode="2" android:configChanges="0x40003DF4">
+      <intent-filter>
+        <action android:name="android.intent.action.VIEW"/>
+        <category android:name="android.intent.category.DEFAULT"/>
+        <category android:name="android.intent.category.BROWSABLE"/>
+        <data android:scheme="com.netease.uuremote.alipaysdk"/>
+      </intent-filter>
+    </activity>
+    <activity android:theme="@android:01030010" android:name="com.remote.wechat.EntryActivity" android:exported="true" android:taskAffinity="com.netease.uuremote" android:launchMode="2"/>
+    <activity-alias android:theme="@android:01030010" android:name="com.netease.uuremote.wxapi.WXEntryActivity" android:exported="true" android:taskAffinity="com.netease.uuremote" android:launchMode="2" android:targetActivity="com.remote.wechat.EntryActivity"/>
+    <provider android:name="org.jetbrains.compose.resources.AndroidContextProvider" android:enabled="true" android:exported="false" android:authorities="com.netease.uuremote.resources.AndroidContextProvider"/>
+    <provider android:name="com.gpdd.feedback.FeedbackContentProvider" android:exported="false" android:authorities="com.netease.uuremote.feedback.sdk.provider"/>
+    <service android:name="androidx.camera.core.impl.MetadataHolderService" android:enabled="false" android:exported="false">
+      <meta-data android:name="androidx.camera.core.impl.MetadataHolderService.DEFAULT_CONFIG_PROVIDER" android:value="androidx.camera.camera2.Camera2Config$DefaultProvider"/>
+    </service>
+    <provider android:name="androidx.startup.InitializationProvider" android:exported="false" android:authorities="com.netease.uuremote.androidx-startup">
+      <meta-data android:name="androidx.work.WorkManagerInitializer" android:value="androidx.startup"/>
+      <meta-data android:name="androidx.emoji2.text.EmojiCompatInitializer" android:value="androidx.startup"/>
+      <meta-data android:name="androidx.lifecycle.ProcessLifecycleInitializer" android:value="androidx.startup"/>
+      <meta-data android:name="androidx.profileinstaller.ProfileInstallerInitializer" android:value="androidx.startup"/>
+    </provider>
+    <service android:name="androidx.work.impl.background.systemalarm.SystemAlarmService" android:enabled="@7F050002" android:exported="false" android:directBootAware="false"/>
+    <service android:name="androidx.work.impl.background.systemjob.SystemJobService" android:permission="android.permission.BIND_JOB_SERVICE" android:enabled="@7F050004" android:exported="true" android:directBootAware="false"/>
+    <service android:name="androidx.work.impl.foreground.SystemForegroundService" android:enabled="@7F050003" android:exported="false" android:directBootAware="false"/>
+    <receiver android:name="androidx.work.impl.utils.ForceStopRunnable$BroadcastReceiver" android:enabled="true" android:exported="false" android:directBootAware="false"/>
+    <receiver android:name="androidx.work.impl.background.systemalarm.ConstraintProxy$BatteryChargingProxy" android:enabled="false" android:exported="false" android:directBootAware="false">
+      <intent-filter>
+        <action android:name="android.intent.action.ACTION_POWER_CONNECTED"/>
+        <action android:name="android.intent.action.ACTION_POWER_DISCONNECTED"/>
+      </intent-filter>
+    </receiver>
+    <receiver android:name="androidx.work.impl.background.systemalarm.ConstraintProxy$BatteryNotLowProxy" android:enabled="false" android:exported="false" android:directBootAware="false">
+      <intent-filter>
+        <action android:name="android.intent.action.BATTERY_OKAY"/>
+        <action android:name="android.intent.action.BATTERY_LOW"/>
+      </intent-filter>
+    </receiver>
+    <receiver android:name="androidx.work.impl.background.systemalarm.ConstraintProxy$StorageNotLowProxy" android:enabled="false" android:exported="false" android:directBootAware="false">
+      <intent-filter>
+        <action android:name="android.intent.action.DEVICE_STORAGE_LOW"/>
+        <action android:name="android.intent.action.DEVICE_STORAGE_OK"/>
+      </intent-filter>
+    </receiver>
+    <receiver android:name="androidx.work.impl.background.systemalarm.ConstraintProxy$NetworkStateProxy" android:enabled="false" android:exported="false" android:directBootAware="false">
+      <intent-filter>
+        <action android:name="android.net.conn.CONNECTIVITY_CHANGE"/>
+      </intent-filter>
+    </receiver>
+    <receiver android:name="androidx.work.impl.background.systemalarm.ConstraintProxyUpdateReceiver" android:enabled="@7F050002" android:exported="false" android:directBootAware="false">
+      <intent-filter>
+        <action android:name="androidx.work.impl.background.systemalarm.UpdateProxies"/>
+      </intent-filter>
+    </receiver>
+    <receiver android:name="androidx.work.impl.diagnostics.DiagnosticsReceiver" android:permission="android.permission.DUMP" android:enabled="true" android:exported="true" android:directBootAware="false">
+      <intent-filter>
+        <action android:name="androidx.work.diagnostics.REQUEST_DIAGNOSTICS"/>
+      </intent-filter>
+    </receiver>
+    <uses-library android:name="androidx.window.extensions" android:required="false"/>
+    <uses-library android:name="androidx.window.sidecar" android:required="false"/>
+    <service android:name="androidx.room.MultiInstanceInvalidationService" android:exported="false" android:directBootAware="true"/>
+    <receiver android:name="androidx.profileinstaller.ProfileInstallReceiver" android:permission="android.permission.DUMP" android:enabled="true" android:exported="true" android:directBootAware="false">
+      <intent-filter>
+        <action android:name="androidx.profileinstaller.action.INSTALL_PROFILE"/>
+      </intent-filter>
+      <intent-filter>
+        <action android:name="androidx.profileinstaller.action.SKIP_FILE"/>
+      </intent-filter>
+      <intent-filter>
+        <action android:name="androidx.profileinstaller.action.SAVE_PROFILE"/>
+      </intent-filter>
+      <intent-filter>
+        <action android:name="androidx.profileinstaller.action.BENCHMARK_OPERATION"/>
+      </intent-filter>
+    </receiver>
+    <meta-data android:name="ngpush_flyme_appid" android:value="@7F1404C7"/>
+    <meta-data android:name="ngpush_flyme_appkey" android:value="@7F1404C8"/>
+    <receiver android:name="com.netease.inner.pushclient.flyme.MessageReceiver" android:exported="true">
+      <intent-filter>
+        <action android:name="com.meizu.flyme.push.intent.MESSAGE"/>
+        <action android:name="com.meizu.flyme.push.intent.REGISTER.FEEDBACK"/>
+        <action android:name="com.meizu.flyme.push.intent.UNREGISTER.FEEDBACK"/>
+        <action android:name="com.meizu.c2dm.intent.REGISTRATION"/>
+        <action android:name="com.meizu.c2dm.intent.RECEIVE"/>
+        <category android:name="com.netease.uuremote"/>
+      </intent-filter>
+    </receiver>
+    <service android:name="com.meizu.cloud.pushsdk.NotificationService" android:exported="true"/>
+    <receiver android:name="com.meizu.cloud.pushsdk.SystemReceiver" android:exported="false">
+      <intent-filter>
+        <action android:name="com.meizu.cloud.pushservice.action.PUSH_SERVICE_START"/>
+        <category android:name="android.intent.category.DEFAULT"/>
+      </intent-filter>
+    </receiver>
+    <receiver android:name="com.meizu.cloud.pushsdk.MzPushSystemReceiver" android:permission="com.meizu.flyme.permission.PUSH" android:exported="false">
+      <intent-filter>
+        <action android:name="com.meizu.flyme.push.intent.PUSH_SYSTEM"/>
+      </intent-filter>
+    </receiver>
+    <meta-data android:name="ngpush_oppo_appid" android:value="@7F1404CD"/>
+    <meta-data android:name="ngpush_oppo_appkey" android:value="@7F1404CE"/>
+    <service android:name="com.netease.inner.pushclient.oppo.MessageReceiver" android:permission="com.coloros.mcs.permission.SEND_MCS_MESSAGE" android:exported="true">
+      <intent-filter>
+        <action android:name="com.coloros.mcs.action.RECEIVE_MCS_MESSAGE"/>
+      </intent-filter>
+    </service>
+    <service android:name="com.netease.inner.pushclient.oppo.AppPushMessageService" android:permission="com.heytap.mcs.permission.SEND_PUSH_MESSAGE" android:exported="true">
+      <intent-filter>
+        <action android:name="com.heytap.mcs.action.RECEIVE_MCS_MESSAGE"/>
+        <action android:name="com.heytap.msp.push.RECEIVE_MCS_MESSAGE"/>
+      </intent-filter>
+    </service>
+    <uses-library android:name="org.apache.http.legacy" android:required="false"/>
+    <activity android:theme="@android:01030006" android:name="com.alipay.sdk.app.H5PayActivity" android:exported="false" android:configChanges="0x40003DF4"/>
+    <activity android:theme="@android:01030006" android:name="com.alipay.sdk.app.H5AuthActivity" android:exported="false" android:configChanges="0x40003DF4"/>
+    <activity android:theme="@android:01030010" android:name="com.alipay.sdk.app.PayResultActivity" android:exported="true" android:launchMode="3" android:configChanges="0x40003DF4"/>
+    <activity android:name="com.alipay.sdk.app.H5OpenAuthActivity" android:exported="false" android:screenOrientation="3" android:configChanges="0x40003DF4" android:windowSoftInputMode="0x00000012"/>
+    <activity android:theme="@android:01030010" android:name="com.alipay.sdk.app.APayEntranceActivity" android:exported="false" android:configChanges="0x40003DF4"/>
+    <service android:name="com.xuexiang.xupdate.service.DownloadService"/>
+    <provider android:name="com.xuexiang.xupdate.utils.UpdateFileProvider" android:exported="false" android:authorities="com.netease.uuremote.updateFileProvider" android:grantUriPermissions="true">
+      <meta-data android:name="android.support.FILE_PROVIDER_PATHS" android:resource="@7F180005"/>
+    </provider>
+    <activity android:theme="@7F150531" android:name="com.xuexiang.xupdate.widget.UpdateDialogActivity"/>
+    <meta-data android:name="product_id" android:value="a56_2"/>
+    <meta-data android:name="client_key" android:value="zcCpkevgS4qGhQ1HAbRcBQ=="/>
+    <receiver android:name="com.remote.notification.NgPushReceiver" android:permission="com.netease.uuremote.permission.ngpush" android:exported="false">
+      <intent-filter>
+        <action android:name="com.netease.push.action.client.MESSAGE"/>
+        <action android:name="com.netease.push.action.client.NEWID"/>
+        <action android:name="com.netease.push.action.client.METHOD"/>
+        <action android:name="com.netease.push.action.client.CHANNLE_NOTI_CLICK"/>
+        <action android:name="com.netease.push.action.client.SAVE_TOKEN"/>
+        <action android:name="com.netease.push.action.client.CALLBACK_TOKEN"/>
+        <action android:name="com.netease.push.action.client.LOGIN_CALLBACK"/>
+      </intent-filter>
+    </receiver>
+    <service android:label="PushService" android:name="com.netease.pushservice.PushService" android:enabled="true" android:exported="false" android:process=":PushService" android:stopWithTask="true">
+      <intent-filter>
+        <action android:name="com.netease.push.action.service.PUSHSERVICE3"/>
+      </intent-filter>
+    </service>
+    <activity android:theme="@7F15035F" android:name="com.netease.ntunisdk.CommonSdkProxyActivity" android:configChanges="0x000005B0"/>
+    <meta-data android:name="uni_module_deviceInfo" android:value="deviceInfo"/>
+    <meta-data android:name="com.huawei.hms.client.appid" android:value="@7F1404CA"/>
+    <service android:name="com.netease.inner.pushclient.huawei.MessageReceiver" android:permission="com.netease.uuremote.permission.PROCESS_PUSH_MSG" android:exported="false">
+      <intent-filter>
+        <action android:name="com.huawei.push.action.MESSAGING_EVENT"/>
+      </intent-filter>
+    </service>
+    <receiver android:name="com.huawei.hms.support.api.push.PushMsgReceiver" android:permission="com.netease.uuremote.permission.PROCESS_PUSH_MSG" android:exported="true" android:directBootAware="true">
+      <intent-filter>
+        <action android:name="com.huawei.intent.action.PUSH_DELAY_NOTIFY"/>
+        <action android:name="com.huawei.intent.action.PUSH"/>
+      </intent-filter>
+    </receiver>
+    <receiver android:name="com.huawei.hms.support.api.push.PushReceiver" android:permission="com.netease.uuremote.permission.PROCESS_PUSH_MSG" android:exported="true" android:directBootAware="true">
+      <intent-filter>
+        <action android:name="com.huawei.android.push.intent.REGISTRATION"/>
+        <action android:name="com.huawei.android.push.intent.RECEIVE"/>
+      </intent-filter>
+    </receiver>
+    <service android:name="com.huawei.hms.support.api.push.service.HmsMsgService" android:enabled="true" android:exported="true" android:process=":pushservice" android:directBootAware="true">
+      <intent-filter>
+        <action android:name="com.huawei.push.msg.NOTIFY_MSG"/>
+        <action android:name="com.huawei.push.msg.PASSBY_MSG"/>
+      </intent-filter>
+    </service>
+    <provider android:name="com.huawei.hms.support.api.push.PushProvider" android:readPermission="com.netease.uuremote.permission.PUSH_PROVIDER" android:writePermission="com.netease.uuremote.permission.PUSH_WRITE_PROVIDER" android:exported="true" android:authorities="com.netease.uuremote.huawei.push.provider"/>
+    <meta-data android:name="com.huawei.hms.client.service.name:push" android:value="push:6.12.0.300"/>
+    <meta-data android:name="com.huawei.hms.min_api_level:push:push" android:value="1"/>
+    <activity android:name="com.huawei.hms.support.api.push.TransActivity" android:exported="false"/>
+    <meta-data android:name="ngpush_miui_appid" android:value="@7F1404CB"/>
+    <meta-data android:name="ngpush_miui_appkey" android:value="@7F1404CC"/>
+    <receiver android:name="com.netease.inner.pushclient.miui.MessageReceiver" android:exported="true">
+      <intent-filter>
+        <action android:name="com.xiaomi.mipush.RECEIVE_MESSAGE"/>
+      </intent-filter>
+      <intent-filter>
+        <action android:name="com.xiaomi.mipush.MESSAGE_ARRIVED"/>
+      </intent-filter>
+      <intent-filter>
+        <action android:name="com.xiaomi.mipush.ERROR"/>
+      </intent-filter>
+    </receiver>
+    <meta-data android:name="MIPUSH_SDK_VERSION_CODE" android:value="50900"/>
+    <meta-data android:name="MIPUSH_SDK_VERSION_NAME" android:value="5_9_0-C"/>
+    <service android:name="com.xiaomi.push.service.XMPushService" android:enabled="true" android:process=":pushservice"/>
+    <service android:name="com.xiaomi.push.service.XMJobService" android:permission="android.permission.BIND_JOB_SERVICE" android:enabled="true" android:exported="false" android:process=":pushservice"/>
+    <service android:name="com.xiaomi.mipush.sdk.PushMessageHandler" android:permission="com.xiaomi.xmsf.permission.MIPUSH_RECEIVE" android:enabled="true" android:exported="true"/>
+    <service android:name="com.xiaomi.mipush.sdk.MessageHandleService" android:enabled="true"/>
+    <receiver android:name="com.xiaomi.push.service.receivers.PingReceiver" android:exported="false" android:process=":pushservice">
+      <intent-filter>
+        <action android:name="com.xiaomi.push.PING_TIMER"/>
+      </intent-filter>
+    </receiver>
+    <activity android:theme="@android:01030010" android:name="com.xiaomi.mipush.sdk.NotificationClickedActivity" android:enabled="true" android:exported="true" android:excludeFromRecents="true" android:launchMode="3">
+      <meta-data android:name="supportStyle" android:value="scene|voip"/>
+    </activity>
+    <meta-data android:name="sdkVersion" android:value="3400"/>
+    <service android:name="com.vivo.push.sdk.service.CommandClientService" android:permission="com.push.permission.UPSTAGESERVICE" android:exported="true"/>
+    <activity android:theme="@android:01030010" android:name="com.vivo.push.sdk.LinkProxyClientActivity" android:exported="false" android:screenOrientation="1"/>
+    <receiver android:name="com.netease.inner.pushclient.vivo.MessageReceiver" android:exported="false">
+      <intent-filter>
+        <action android:name="com.vivo.pushclient.action.RECEIVE"/>
+      </intent-filter>
+    </receiver>
+    <meta-data android:name="com.vivo.push.api_key" android:value="@7F1404D0"/>
+    <meta-data android:name="com.vivo.push.app_id" android:value="@7F1404CF"/>
+    <meta-data android:name="sdk_version_vivo" android:value="504"/>
+    <meta-data android:name="local_iv" android:value="MzMsMzQsMzUsMzYsMzcsMzgsMzksNDAsNDEsMzIsMzgsMzcsMzYsMzUsMzQsMzMsI0AzNCwzMiwzMywzNywzMywzNCwzMiwzMywzMywzMywzNCw0MSwzNSwzNSwzMiwzMiwjQDMzLDM0LDM1LDM2LDM3LDM4LDM5LDQwLDQxLDMyLDM4LDM3LDMzLDM1LDM0LDMzLCNAMzQsMzIsMzMsMzcsMzMsMzQsMzIsMzMsMzMsMzMsMzQsNDEsMzUsMzIsMzIsMzI"/>
+    <meta-data android:name="com.vivo.push.support_monitor" android:value="1"/>
+    <meta-data android:name="com.hihonor.push.app_id" android:value="@7F1404C9"/>
+    <service android:name="com.netease.inner.pushclient.honor.HonorPushService" android:exported="false">
+      <intent-filter>
+        <action android:name="com.hihonor.push.action.MESSAGING_EVENT"/>
+      </intent-filter>
+    </service>
+    <meta-data android:name="com.hihonor.push.sdk_version" android:value="7.0.61.302"/>
+    <provider android:name="com.huawei.hms.aaid.InitProvider" android:exported="false" android:authorities="com.netease.uuremote.aaidinitprovider" android:initOrder="500"/>
+    <meta-data android:name="com.huawei.hms.client.service.name:opendevice" android:value="opendevice:6.12.0.300"/>
+    <meta-data android:name="com.huawei.hms.min_api_level:opendevice:push" android:value="1"/>
+    <provider android:name="com.sensorsdata.analytics.android.sdk.data.SensorsDataContentProvider" android:enabled="true" android:exported="false" android:authorities="com.netease.uuremote.SensorsDataContentProvider"/>
+    <meta-data android:name="com.sensorsdata.analytics.android.MainProcessName" android:value="com.netease.uuremote"/>
+    <meta-data android:name="com.sensorsdata.analytics.android.version" android:value="0.3.5"/>
+    <meta-data android:name="com.huawei.hms.client.service.name:base" android:value="base:6.11.0.302"/>
+    <meta-data android:name="com.huawei.hms.min_api_level:base:hmscore" android:value="1"/>
+    <meta-data android:name="availableLoaded" android:value="yes"/>
+    <activity android:theme="@7F150123" android:name="com.huawei.hms.activity.BridgeActivity" android:exported="false" android:excludeFromRecents="true" android:screenOrientation="3" android:configChanges="0x40002F84" android:hardwareAccelerated="true">
+      <meta-data android:name="hwc-theme" android:value="androidhwext:style/Theme.Emui.Translucent"/>
+    </activity>
+    <activity android:name="com.huawei.hms.activity.EnableServiceActivity" android:exported="false" android:configChanges="0x00000DA0"/>
+    <provider android:name="com.huawei.agconnect.core.provider.AGConnectInitializeProvider" android:exported="false" android:authorities="com.netease.uuremote.AGCInitializeProvider"/>
+    <service android:name="com.huawei.agconnect.core.ServiceDiscovery" android:exported="false"/>
+    <meta-data android:name="io.sentry.gradle-plugin-integrations" android:value="AppStartInstrumentation,ComposeInstrumentation,DatabaseInstrumentation,FileIOInstrumentation"/>
+    <meta-data android:name="com.huawei.hms.client.appid" android:value="appid=107498593"/>
+  </application>
+</manifest>
